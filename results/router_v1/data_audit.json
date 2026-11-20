@@ -1,0 +1,64 @@
+{
+  "raw_rows": 36497,
+  "removed_normalized_duplicate_rows": 16,
+  "retained_rows": 36481,
+  "split_sizes": {
+    "train": 21887,
+    "test": 7297,
+    "validation": 7297
+  },
+  "task_count": 86,
+  "invalid_quality_or_cost": 0,
+  "features": [
+    "prompt_characters",
+    "digit_proportion",
+    "code_indicator",
+    "multiple_choice_indicator"
+  ],
+  "training_feature_summary": {
+    "prompt_characters": {
+      "count": 21887.0,
+      "mean": 762.2185315484078,
+      "std": 429.50159830263004,
+      "min": 26.0,
+      "25%": 371.0,
+      "50%": 714.0,
+      "75%": 1108.0,
+      "max": 5001.0
+    },
+    "digit_proportion": {
+      "count": 21887.0,
+      "mean": 0.009331156228271796,
+      "std": 0.015137508104838392,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.020502200417368117,
+      "max": 0.3508771929824561
+    },
+    "code_indicator": {
+      "count": 21887.0,
+      "mean": 0.0003198245533878558,
+      "std": 0.017881187717037228,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 1.0
+    },
+    "multiple_choice_indicator": {
+      "count": 21887.0,
+      "mean": 0.7000502581441038,
+      "std": 0.45824610033579116,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0
+    }
+  },
+  "group_overlap": 0,
+  "grouping": "NFKC and whitespace-normalized exact prompt deduplication; no semantic-near-duplicate guarantee",
+  "source_url": "https://huggingface.co/datasets/withmartian/routerbench",
+  "source_sha256": "ba4f77f19517610a707c374e99322d7750c30fc4ae7ff5527888595a1e65d36d"
+}

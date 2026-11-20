@@ -1,0 +1,557 @@
+{
+  "models": [
+    "mistralai/mixtral-8x7b-chat",
+    "gpt-3.5-turbo-1106",
+    "gpt-4-1106-preview"
+  ],
+  "short_names": [
+    "Mixtral",
+    "GPT-3.5",
+    "GPT-4"
+  ],
+  "features": [
+    "prompt_characters",
+    "digit_proportion",
+    "code_indicator",
+    "multiple_choice_indicator"
+  ],
+  "lambdas": [
+    0.0,
+    0.05,
+    0.1,
+    0.2,
+    0.4
+  ],
+  "seed": 42,
+  "max_depth": 2,
+  "min_leaf": 1095,
+  "reference_cost_usd": 0.0032953081738018,
+  "candidates": [
+    [
+      0,
+      371.0
+    ],
+    [
+      0,
+      714.0
+    ],
+    [
+      0,
+      1108.0
+    ],
+    [
+      1,
+      0.0
+    ],
+    [
+      1,
+      0.020502200417368117
+    ],
+    [
+      2,
+      0.5
+    ],
+    [
+      3,
+      0.5
+    ]
+  ],
+  "policies": {
+    "0.0": {
+      "trees": {
+        "OPT_depth0": {
+          "model": 2,
+          "score": 17113.749999999996,
+          "n": 21887,
+          "depth": 0,
+          "leaves": 1,
+          "runtime_seconds": 0.00028254196513444185
+        },
+        "OPT_depth1": {
+          "model": 2,
+          "score": 17113.749999999996,
+          "n": 21887,
+          "depth": 0,
+          "leaves": 1,
+          "runtime_seconds": 0.002018334052991122
+        },
+        "OPT_depth2": {
+          "model": 2,
+          "score": 17113.749999999996,
+          "n": 21887,
+          "depth": 0,
+          "leaves": 1,
+          "runtime_seconds": 0.00993758300319314
+        },
+        "Greedy_depth2": {
+          "model": 2,
+          "score": 17113.749999999996,
+          "n": 21887,
+          "depth": 0,
+          "leaves": 1,
+          "runtime_seconds": 0.002051750023383647
+        }
+      },
+      "best_fixed_training": 2,
+      "random_weights_validation": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "0.05": {
+      "trees": {
+        "OPT_depth0": {
+          "model": 2,
+          "score": 16019.400000000056,
+          "n": 21887,
+          "depth": 0,
+          "leaves": 1,
+          "runtime_seconds": 0.0002055829972960055
+        },
+        "OPT_depth1": {
+          "feature": 3,
+          "threshold": 0.5,
+          "left": {
+            "model": 1,
+            "score": 3814.8377229387365,
+            "n": 6565,
+            "depth": 0,
+            "leaves": 1
+          },
+          "right": {
+            "model": 2,
+            "score": 12335.750401479881,
+            "n": 15322,
+            "depth": 0,
+            "leaves": 1
+          },
+          "score": 16150.588124418618,
+          "n": 21887,
+          "depth": 1,
+          "leaves": 2,
+          "runtime_seconds": 0.002071166003588587
+        },
+        "OPT_depth2": {
+          "feature": 0,
+          "threshold": 714.0,
+          "left": {
+            "model": 2,
+            "score": 8626.56954621194,
+            "n": 10950,
+            "depth": 0,
+            "leaves": 1
+          },
+          "right": {
+            "feature": 3,
+            "threshold": 0.5,
+            "left": {
+              "model": 1,
+              "score": 3006.4108473948,
+              "n": 5017,
+              "depth": 0,
+              "leaves": 1
+            },
+            "right": {
+              "model": 2,
+              "score": 4723.32074745567,
+              "n": 5920,
+              "depth": 0,
+              "leaves": 1
+            },
+            "score": 7729.73159485047,
+            "n": 10937,
+            "depth": 1,
+            "leaves": 2
+          },
+          "score": 16356.30114106241,
+          "n": 21887,
+          "depth": 2,
+          "leaves": 3,
+          "runtime_seconds": 0.010015291976742446
+        },
+        "Greedy_depth2": {
+          "feature": 3,
+          "threshold": 0.5,
+          "left": {
+            "feature": 0,
+            "threshold": 714.0,
+            "left": {
+              "model": 2,
+              "score": 1014.1398921876767,
+              "n": 1548,
+              "depth": 0,
+              "leaves": 1
+            },
+            "right": {
+              "model": 1,
+              "score": 3006.4108473948,
+              "n": 5017,
+              "depth": 0,
+              "leaves": 1
+            },
+            "score": 4020.5507395824766,
+            "n": 6565,
+            "depth": 1,
+            "leaves": 2
+          },
+          "right": {
+            "model": 2,
+            "score": 12335.750401479881,
+            "n": 15322,
+            "depth": 0,
+            "leaves": 1
+          },
+          "score": 16356.301141062359,
+          "n": 21887,
+          "depth": 2,
+          "leaves": 3,
+          "runtime_seconds": 0.0037545840023085475
+        }
+      },
+      "best_fixed_training": 2,
+      "random_weights_validation": [
+        0.0,
+        0.2291352610661916,
+        0.7708647389338085
+      ]
+    },
+    "0.1": {
+      "trees": {
+        "OPT_depth0": {
+          "model": 2,
+          "score": 14925.049999999963,
+          "n": 21887,
+          "depth": 0,
+          "leaves": 1,
+          "runtime_seconds": 0.00022924999939277768
+        },
+        "OPT_depth1": {
+          "feature": 3,
+          "threshold": 0.5,
+          "left": {
+            "model": 1,
+            "score": 3772.825445877482,
+            "n": 6565,
+            "depth": 0,
+            "leaves": 1
+          },
+          "right": {
+            "model": 2,
+            "score": 11944.500802959774,
+            "n": 15322,
+            "depth": 0,
+            "leaves": 1
+          },
+          "score": 15717.326248837257,
+          "n": 21887,
+          "depth": 1,
+          "leaves": 2,
+          "runtime_seconds": 0.002004042034968734
+        },
+        "OPT_depth2": {
+          "feature": 0,
+          "threshold": 714.0,
+          "left": {
+            "model": 2,
+            "score": 8396.489092423759,
+            "n": 10950,
+            "depth": 0,
+            "leaves": 1
+          },
+          "right": {
+            "feature": 3,
+            "threshold": 0.5,
+            "left": {
+              "model": 1,
+              "score": 2967.8216947896126,
+              "n": 5017,
+              "depth": 0,
+              "leaves": 1
+            },
+            "right": {
+              "model": 2,
+              "score": 4483.641494911373,
+              "n": 5920,
+              "depth": 0,
+              "leaves": 1
+            },
+            "score": 7451.463189700986,
+            "n": 10937,
+            "depth": 1,
+            "leaves": 2
+          },
+          "score": 15847.952282124745,
+          "n": 21887,
+          "depth": 2,
+          "leaves": 3,
+          "runtime_seconds": 0.010771583009045571
+        },
+        "Greedy_depth2": {
+          "feature": 3,
+          "threshold": 0.5,
+          "left": {
+            "feature": 0,
+            "threshold": 714.0,
+            "left": {
+              "model": 2,
+              "score": 935.6297843753588,
+              "n": 1548,
+              "depth": 0,
+              "leaves": 1
+            },
+            "right": {
+              "model": 1,
+              "score": 2967.8216947896126,
+              "n": 5017,
+              "depth": 0,
+              "leaves": 1
+            },
+            "score": 3903.4514791649713,
+            "n": 6565,
+            "depth": 1,
+            "leaves": 2
+          },
+          "right": {
+            "model": 2,
+            "score": 11944.500802959774,
+            "n": 15322,
+            "depth": 0,
+            "leaves": 1
+          },
+          "score": 15847.952282124745,
+          "n": 21887,
+          "depth": 2,
+          "leaves": 3,
+          "runtime_seconds": 0.003758292004931718
+        }
+      },
+      "best_fixed_training": 2,
+      "random_weights_validation": [
+        0.0,
+        0.2291352610661916,
+        0.7708647389338085
+      ]
+    },
+    "0.2": {
+      "trees": {
+        "OPT_depth0": {
+          "model": 1,
+          "score": 13304.485827728728,
+          "n": 21887,
+          "depth": 0,
+          "leaves": 1,
+          "runtime_seconds": 0.00022358400747179985
+        },
+        "OPT_depth1": {
+          "feature": 3,
+          "threshold": 0.5,
+          "left": {
+            "model": 1,
+            "score": 3688.8008917549505,
+            "n": 6565,
+            "depth": 0,
+            "leaves": 1
+          },
+          "right": {
+            "model": 2,
+            "score": 11162.001605919535,
+            "n": 15322,
+            "depth": 0,
+            "leaves": 1
+          },
+          "score": 14850.802497674485,
+          "n": 21887,
+          "depth": 1,
+          "leaves": 2,
+          "runtime_seconds": 0.002022458997089416
+        },
+        "OPT_depth2": {
+          "feature": 3,
+          "threshold": 0.5,
+          "left": {
+            "model": 1,
+            "score": 3688.8008917549505,
+            "n": 6565,
+            "depth": 0,
+            "leaves": 1
+          },
+          "right": {
+            "model": 2,
+            "score": 11162.001605919535,
+            "n": 15322,
+            "depth": 0,
+            "leaves": 1
+          },
+          "score": 14850.802497674485,
+          "n": 21887,
+          "depth": 1,
+          "leaves": 2,
+          "runtime_seconds": 0.009954334003850818
+        },
+        "Greedy_depth2": {
+          "feature": 3,
+          "threshold": 0.5,
+          "left": {
+            "model": 1,
+            "score": 3688.8008917549505,
+            "n": 6565,
+            "depth": 0,
+            "leaves": 1
+          },
+          "right": {
+            "model": 2,
+            "score": 11162.001605919535,
+            "n": 15322,
+            "depth": 0,
+            "leaves": 1
+          },
+          "score": 14850.802497674485,
+          "n": 21887,
+          "depth": 1,
+          "leaves": 2,
+          "runtime_seconds": 0.0035134589998051524
+        }
+      },
+      "best_fixed_training": 1,
+      "random_weights_validation": [
+        0.0,
+        0.2997122104974647,
+        0.7002877895025353
+      ]
+    },
+    "0.4": {
+      "trees": {
+        "OPT_depth0": {
+          "model": 1,
+          "score": 12981.121655457568,
+          "n": 21887,
+          "depth": 0,
+          "leaves": 1,
+          "runtime_seconds": 0.00022670900216326118
+        },
+        "OPT_depth1": {
+          "feature": 3,
+          "threshold": 0.5,
+          "left": {
+            "model": 1,
+            "score": 3520.7517835098893,
+            "n": 6565,
+            "depth": 0,
+            "leaves": 1
+          },
+          "right": {
+            "model": 2,
+            "score": 9597.003211839094,
+            "n": 15322,
+            "depth": 0,
+            "leaves": 1
+          },
+          "score": 13117.754995348983,
+          "n": 21887,
+          "depth": 1,
+          "leaves": 2,
+          "runtime_seconds": 0.002175999979954213
+        },
+        "OPT_depth2": {
+          "feature": 0,
+          "threshold": 1108.0,
+          "left": {
+            "feature": 3,
+            "threshold": 0.5,
+            "left": {
+              "model": 1,
+              "score": 2193.654697244657,
+              "n": 3988,
+              "depth": 0,
+              "leaves": 1
+            },
+            "right": {
+              "model": 2,
+              "score": 8252.463455271194,
+              "n": 12444,
+              "depth": 0,
+              "leaves": 1
+            },
+            "score": 10446.118152515852,
+            "n": 16432,
+            "depth": 1,
+            "leaves": 2
+          },
+          "right": {
+            "model": 1,
+            "score": 2886.5430131241214,
+            "n": 5455,
+            "depth": 0,
+            "leaves": 1
+          },
+          "score": 13332.661165639973,
+          "n": 21887,
+          "depth": 2,
+          "leaves": 3,
+          "runtime_seconds": 0.010182374971918762
+        },
+        "Greedy_depth2": {
+          "feature": 3,
+          "threshold": 0.5,
+          "left": {
+            "model": 1,
+            "score": 3520.7517835098893,
+            "n": 6565,
+            "depth": 0,
+            "leaves": 1
+          },
+          "right": {
+            "feature": 0,
+            "threshold": 1108.0,
+            "left": {
+              "model": 2,
+              "score": 8252.463455271194,
+              "n": 12444,
+              "depth": 0,
+              "leaves": 1
+            },
+            "right": {
+              "model": 1,
+              "score": 1559.44592685888,
+              "n": 2878,
+              "depth": 0,
+              "leaves": 1
+            },
+            "score": 9811.909382130074,
+            "n": 15322,
+            "depth": 1,
+            "leaves": 2
+          },
+          "score": 13332.661165639964,
+          "n": 21887,
+          "depth": 2,
+          "leaves": 3,
+          "runtime_seconds": 0.003677792032249272
+        }
+      },
+      "best_fixed_training": 1,
+      "random_weights_validation": [
+        0.0,
+        0.43908455529669727,
+        0.5609154447033027
+      ]
+    }
+  },
+  "source_hashes": {
+    "router_v1/core.py": "d233ddfef110cdeed1fba35f816323117b4f5d94f51acc1e36ad2e8ca4ee9e09",
+    "router_v1/experiment.py": "c0f0335a8f3cdfc3e8f0bf8ba4403ef73e0de78e0de597884d021e8f45c4d086"
+  },
+  "manifest_sha256": "b53effeee5f15829f222d0ff481015a548623bf343a7acc71f3fcff68995554b",
+  "data_hashes": {
+    "train": "f1ba5cdf9b298eeed5e7031be75210ff96e921c0097b5393a28f07edcb28b490",
+    "validation": "c8aa742d399201fe01b62b1c4985ac004f41635b9086cf73a1e7c13cdc708d40",
+    "test": "df376f1166fe9520f2c849cda75de903d782b5eda408f6de46f63cd8afa0ba49"
+  },
+  "environment": {
+    "python": "3.12.1",
+    "numpy": "2.4.6",
+    "pandas": "3.0.3"
+  },
+  "test_outcomes_used_in_training": false
+}

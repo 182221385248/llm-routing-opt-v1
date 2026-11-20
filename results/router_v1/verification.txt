@@ -1,0 +1,10 @@
+Verification completed 2026-11-20.
+7 unittest checks passed (optimizer enumeration, XOR distinction, min leaf/ties,
+numerical ties, prompt parsing, invalid prompt rejection, mixture/bootstrap math).
+Independent read-only review found no substantive implementation defects.
+Source hashes and split NPZ hashes match frozen.json.
+Normalized prompt groups are unique and disjoint across splits.
+Per-prompt OPT outputs reconcile to every reported test mean quality/cost.
+All 45 metric rows and 36,485 OPT route rows generated successfully.
+Quality-cost chart and policy-tree image visually inspected; labels readable.
+One held-out test evaluation, after freezing; no post-test model changes.

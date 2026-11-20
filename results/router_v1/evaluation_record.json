@@ -1,0 +1,10 @@
+{
+  "frozen_sha256": "6e3b705abd6acef56f9bf7f70319c1a26ff055eb72e051629da2e4ef029c8b98",
+  "evaluation_source_sha256": "e00ea06d44e60aa6e0f4f0e9419bd4e30c4a364b5a84e5fe3fd6b92c8e116a11",
+  "test_n": 7297,
+  "bootstrap_replicates": 1000,
+  "bootstrap_seed": 20261120,
+  "ci_scope": "95% percentile intervals, paired/task-stratified; fixed trained policies and task counts; no multiplicity adjustment",
+  "all_greedy_and_opt_test_actions_equal": true,
+  "no_test_selection": true
+}
