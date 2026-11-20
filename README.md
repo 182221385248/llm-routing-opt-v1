@@ -1,6 +1,6 @@
 # Cost-Aware LLM Routing with Optimal Policy Trees
 
-第一版 **RouterBench Offline Experiment**：使用 Prompt Features 学习可解释的 LLM Routing Rules，比较 Quality–Cost Trade-off。保留原始 V1 Settings 和 Results，不包含后来讨论的 Batch Allocation 方向。
+Version 1 of the **RouterBench offline experiment** learns interpretable LLM routing rules from prompt features and evaluates the quality–cost trade-off. This repository preserves the original V1 settings and results and does not include batch-allocation experiments.
 
 ## Frozen V1 results
 

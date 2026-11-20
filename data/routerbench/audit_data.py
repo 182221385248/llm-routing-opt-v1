@@ -6,6 +6,6 @@ o={'shape':list(d.shape),'sample_id_duplicates':int(d.sample_id.duplicated().sum
 for m in models:
  q=pd.to_numeric(d[m],errors='coerce');c=d[m+'|total_cost']
  o['models'][m]={'invalid_quality':int(q.isna().sum()),'quality_values':q.value_counts().to_dict(),'mean_quality':float(q.mean()),'mean_cost':float(c.mean()),'invalid_cost':int((~np.isfinite(c)|(c<0)).sum()),'zero_cost':int((c==0).sum())}
-o['prompt_type']=str(type(d.prompt.iloc[0]));o['prompt_example']=str(d.prompt.iloc[0])[:500]
+o['prompt_type']=str(type(d.prompt.iloc[0]))
 Path('data/routerbench/audit.json').write_text(json.dumps(o,indent=2))
 print(json.dumps(o,indent=2))
