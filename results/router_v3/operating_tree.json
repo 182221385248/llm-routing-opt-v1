@@ -1,0 +1,60 @@
+{
+ "lambda": 0.05,
+ "tree": {
+  "feature": 8,
+  "threshold": -0.06758824586868285,
+  "left": {
+   "feature": 4,
+   "threshold": 0.14525744318962097,
+   "left": {
+    "model": 4,
+    "depth": 0,
+    "leaves": 1
+   },
+   "right": {
+    "model": 3,
+    "depth": 0,
+    "leaves": 1
+   },
+   "depth": 1,
+   "leaves": 2
+  },
+  "right": {
+   "feature": 4,
+   "threshold": 0.33615224063396454,
+   "left": {
+    "model": 4,
+    "depth": 0,
+    "leaves": 1
+   },
+   "right": {
+    "model": 3,
+    "depth": 0,
+    "leaves": 1
+   },
+   "depth": 1,
+   "leaves": 2
+  },
+  "depth": 2,
+  "leaves": 4,
+  "score": 13301.098202168112
+ },
+ "feature_names": [
+  "prompt_characters",
+  "digit_proportion",
+  "code_indicator",
+  "multiple_choice_indicator",
+  "embedding_pc1",
+  "embedding_pc2",
+  "embedding_pc3",
+  "embedding_pc4",
+  "embedding_pc5"
+ ],
+ "models": [
+  "Mistral-7B",
+  "WizardLM-13B",
+  "Mixtral-8x7B",
+  "Yi-34B",
+  "GPT-4"
+ ]
+}

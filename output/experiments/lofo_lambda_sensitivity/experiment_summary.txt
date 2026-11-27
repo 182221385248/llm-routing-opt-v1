@@ -1,0 +1,21 @@
+UNSEEN-FAMILY LAMBDA SENSITIVITY
+
+Protocol: unchanged original leave-one-family-out procedure. Hold out all rows of one family as test. Use the original training and validation partitions from all other families. Exclude other families' original test rows. Fit action selection, PCA, models and leaf-size selection without the held-out family. Evaluate five original methods; no cascade extension.
+
+Coverage: newly evaluated lambda=0.05 and reran lambda=0.2. The original CSV already contained lambda=0.1 and 0.2. Reproduced the 24 lambda=0.2 rows for both OPT variants, best fixed and classifier within 1e-6. Regress-and-compare is checked separately and any discrepancy is disclosed in run_record.json. No conclusion here relies on that baseline. Original files are unchanged.
+
+Embedding-enabled OPT reward minus training-selected best fixed:
+Family | lambda=.05 | lambda=.1 | lambda=.2
+ARC | -0.000230 | +0.000147 | +0.011415
+HellaSwag | -0.077081 | -0.174041 | -0.093283
+MBPP | -0.001876 | +0.097294 | -0.204562
+MMLU | -0.000715 | -0.003298 | +0.046459
+Other | +0.001981 | +0.060163 | -0.008531
+Winogrande | -0.253702 | -0.240633 | -0.076052
+
+Compare methods within the same family and lambda. Do not compare raw reward across different lambda values or fit-specific normalizations. Values are point estimates, without new confidence intervals. Do not select lambda from held-out-family outcomes and then present that same evaluation as external validation.
+
+See combined_results.csv for quality and reward for all three weights. The new_runs.csv also records costs, overhead and per-fit cost normalization for .05 and .2. The historical .1 file did not contain cost columns; those cells remain blank rather than invented.
+
+Reproduction caveat: The six Regress-and-compare rows at lambda=.2 differ from the historical CSV. The cause remains unresolved. All new-run methods reproduce across the two current executions. The 24 historical rows for OPT variants, best fixed and classifier reproduce within 1e-6. Conclusions compare OPT to best fixed and do not rely on regress-and-compare.
+Current-run repetition maximum reward difference: 0.0

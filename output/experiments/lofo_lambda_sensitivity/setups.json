@@ -1,0 +1,1135 @@
+[
+  {
+    "family": "ARC",
+    "lambda_value": 0.05,
+    "n_train": 16264,
+    "n_validation": 5422,
+    "n_test": 1470,
+    "actions": [
+      "Mistral-7B",
+      "WizardLM-13B",
+      "Mixtral-8x7B",
+      "Yi-34B",
+      "GPT-4"
+    ],
+    "best_fixed": "GPT-4",
+    "opt_leaf": 163,
+    "opt_uses_embedding": true,
+    "opt_tree": {
+      "feature": 7,
+      "threshold": 0.030181259643286492,
+      "left": {
+        "feature": 4,
+        "threshold": -0.2547941952943802,
+        "left": {
+          "model": 3,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "right": {
+        "feature": 0,
+        "threshold": 88.5,
+        "left": {
+          "model": 2,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "depth": 2,
+      "leaves": 4,
+      "score": 12479.313375933656
+    },
+    "surface_tree": {
+      "feature": 0,
+      "threshold": 1040.0,
+      "left": {
+        "feature": 0,
+        "threshold": 88.5,
+        "left": {
+          "model": 2,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "right": {
+        "feature": 1,
+        "threshold": 0.0008492582710459828,
+        "left": {
+          "model": 3,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "depth": 2,
+      "leaves": 4,
+      "score": 12396.237616296421
+    }
+  },
+  {
+    "family": "ARC",
+    "lambda_value": 0.2,
+    "n_train": 16264,
+    "n_validation": 5422,
+    "n_test": 1470,
+    "actions": [
+      "Mistral-7B",
+      "WizardLM-13B",
+      "Mixtral-8x7B",
+      "Yi-34B",
+      "GPT-4"
+    ],
+    "best_fixed": "Yi-34B",
+    "opt_leaf": 407,
+    "opt_uses_embedding": true,
+    "opt_tree": {
+      "feature": 0,
+      "threshold": 728.0599999999995,
+      "left": {
+        "feature": 0,
+        "threshold": 158.5,
+        "left": {
+          "model": 2,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "right": {
+        "feature": 5,
+        "threshold": -0.17333918809890747,
+        "left": {
+          "model": 2,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 3,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "depth": 2,
+      "leaves": 4,
+      "score": 11318.096741658821
+    },
+    "surface_tree": {
+      "feature": 0,
+      "threshold": 728.0599999999995,
+      "left": {
+        "feature": 0,
+        "threshold": 158.5,
+        "left": {
+          "model": 2,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "right": {
+        "feature": 3,
+        "threshold": 0.5,
+        "left": {
+          "model": 2,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 3,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "depth": 2,
+      "leaves": 4,
+      "score": 11334.868626949557
+    }
+  },
+  {
+    "family": "HellaSwag",
+    "lambda_value": 0.05,
+    "n_train": 11120,
+    "n_validation": 3708,
+    "n_test": 10042,
+    "actions": [
+      "Mistral-7B",
+      "WizardLM-13B",
+      "Mixtral-8x7B",
+      "Yi-34B",
+      "GPT-3.5",
+      "Claude-1",
+      "GPT-4"
+    ],
+    "best_fixed": "GPT-4",
+    "opt_leaf": 278,
+    "opt_uses_embedding": true,
+    "opt_tree": {
+      "feature": 5,
+      "threshold": 0.29007654547691347,
+      "left": {
+        "feature": 5,
+        "threshold": 0.15914325416088104,
+        "left": {
+          "model": 6,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "right": {
+        "feature": 8,
+        "threshold": 0.08890752121806145,
+        "left": {
+          "model": 6,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "depth": 2,
+      "leaves": 4,
+      "score": 8489.296444078675
+    },
+    "surface_tree": {
+      "feature": 0,
+      "threshold": 520.0,
+      "left": {
+        "feature": 0,
+        "threshold": 152.5,
+        "left": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 6,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "right": {
+        "feature": 3,
+        "threshold": 0.5,
+        "left": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 6,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "depth": 2,
+      "leaves": 4,
+      "score": 8481.371444478866
+    }
+  },
+  {
+    "family": "HellaSwag",
+    "lambda_value": 0.2,
+    "n_train": 11120,
+    "n_validation": 3708,
+    "n_test": 10042,
+    "actions": [
+      "Mistral-7B",
+      "WizardLM-13B",
+      "Mixtral-8x7B",
+      "Yi-34B",
+      "GPT-3.5",
+      "Claude-1",
+      "GPT-4"
+    ],
+    "best_fixed": "GPT-3.5",
+    "opt_leaf": 1112,
+    "opt_uses_embedding": true,
+    "opt_tree": {
+      "feature": 8,
+      "threshold": 0.05183563660830261,
+      "left": {
+        "feature": 0,
+        "threshold": 616.5,
+        "left": {
+          "model": 6,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 2,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "right": {
+        "feature": 5,
+        "threshold": 0.022264420986175537,
+        "left": {
+          "model": 6,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "depth": 2,
+      "leaves": 4,
+      "score": 7553.1930565552
+    },
+    "surface_tree": {
+      "feature": 0,
+      "threshold": 633.0,
+      "left": {
+        "feature": 0,
+        "threshold": 173.5,
+        "left": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 6,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "right": {
+        "feature": 0,
+        "threshold": 1591.5,
+        "left": {
+          "model": 2,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 3,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "depth": 2,
+      "leaves": 4,
+      "score": 7541.758518003997
+    }
+  },
+  {
+    "family": "MBPP",
+    "lambda_value": 0.05,
+    "n_train": 16891,
+    "n_validation": 5631,
+    "n_test": 425,
+    "actions": [
+      "Mistral-7B",
+      "WizardLM-13B",
+      "Mixtral-8x7B",
+      "Yi-34B",
+      "GPT-4"
+    ],
+    "best_fixed": "GPT-4",
+    "opt_leaf": 1690,
+    "opt_uses_embedding": true,
+    "opt_tree": {
+      "feature": 8,
+      "threshold": -0.05179663151502609,
+      "left": {
+        "feature": 4,
+        "threshold": 0.08583512902259827,
+        "left": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 3,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "right": {
+        "feature": 4,
+        "threshold": 0.2771849036216736,
+        "left": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 3,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "depth": 2,
+      "leaves": 4,
+      "score": 13119.701562749755
+    },
+    "surface_tree": {
+      "feature": 1,
+      "threshold": 0.0,
+      "left": {
+        "feature": 0,
+        "threshold": 1009.5,
+        "left": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 3,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "right": {
+        "model": 4,
+        "depth": 0,
+        "leaves": 1
+      },
+      "depth": 2,
+      "leaves": 3,
+      "score": 13035.786105832178
+    }
+  },
+  {
+    "family": "MBPP",
+    "lambda_value": 0.2,
+    "n_train": 16891,
+    "n_validation": 5631,
+    "n_test": 425,
+    "actions": [
+      "Mistral-7B",
+      "WizardLM-13B",
+      "Mixtral-8x7B",
+      "Yi-34B",
+      "GPT-4"
+    ],
+    "best_fixed": "Yi-34B",
+    "opt_leaf": 169,
+    "opt_uses_embedding": true,
+    "opt_tree": {
+      "feature": 0,
+      "threshold": 670.0,
+      "left": {
+        "feature": 0,
+        "threshold": 108.5,
+        "left": {
+          "model": 3,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "right": {
+        "feature": 5,
+        "threshold": -0.16723626852035522,
+        "left": {
+          "model": 2,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 3,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "depth": 2,
+      "leaves": 4,
+      "score": 11848.35843593159
+    },
+    "surface_tree": {
+      "feature": 0,
+      "threshold": 714.0,
+      "left": {
+        "feature": 0,
+        "threshold": 108.5,
+        "left": {
+          "model": 3,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "right": {
+        "feature": 3,
+        "threshold": 0.5,
+        "left": {
+          "model": 2,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 3,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "depth": 2,
+      "leaves": 4,
+      "score": 11866.275629122521
+    }
+  },
+  {
+    "family": "MMLU",
+    "lambda_value": 0.05,
+    "n_train": 8725,
+    "n_validation": 2908,
+    "n_test": 14037,
+    "actions": [
+      "Mistral-7B",
+      "WizardLM-13B",
+      "Mixtral-8x7B",
+      "Yi-34B",
+      "GPT-4"
+    ],
+    "best_fixed": "GPT-4",
+    "opt_leaf": 437,
+    "opt_uses_embedding": true,
+    "opt_tree": {
+      "feature": 6,
+      "threshold": 0.16677498638629915,
+      "left": {
+        "feature": 4,
+        "threshold": 0.26902665197849274,
+        "left": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 3,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "right": {
+        "feature": 7,
+        "threshold": 0.023446518927812576,
+        "left": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 3,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "depth": 2,
+      "leaves": 4,
+      "score": 6867.572364561151
+    },
+    "surface_tree": {
+      "feature": 0,
+      "threshold": 1078.0,
+      "left": {
+        "feature": 0,
+        "threshold": 84.5,
+        "left": {
+          "model": 2,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "right": {
+        "feature": 3,
+        "threshold": 0.5,
+        "left": {
+          "model": 2,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 3,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "depth": 2,
+      "leaves": 4,
+      "score": 6817.0626602476395
+    }
+  },
+  {
+    "family": "MMLU",
+    "lambda_value": 0.2,
+    "n_train": 8725,
+    "n_validation": 2908,
+    "n_test": 14037,
+    "actions": [
+      "Mistral-7B",
+      "WizardLM-13B",
+      "Mixtral-8x7B",
+      "Yi-34B",
+      "GPT-4"
+    ],
+    "best_fixed": "Yi-34B",
+    "opt_leaf": 437,
+    "opt_uses_embedding": true,
+    "opt_tree": {
+      "feature": 5,
+      "threshold": -0.14537335991859437,
+      "left": {
+        "feature": 8,
+        "threshold": -0.03766762651503086,
+        "left": {
+          "model": 2,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "right": {
+        "feature": 4,
+        "threshold": -0.0017472803592681885,
+        "left": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 3,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "depth": 2,
+      "leaves": 4,
+      "score": 6384.027334223222
+    },
+    "surface_tree": {
+      "feature": 0,
+      "threshold": 792.0,
+      "left": {
+        "feature": 0,
+        "threshold": 158.5,
+        "left": {
+          "model": 2,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "right": {
+        "feature": 3,
+        "threshold": 0.5,
+        "left": {
+          "model": 2,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 3,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "depth": 2,
+      "leaves": 4,
+      "score": 6405.335030128581
+    }
+  },
+  {
+    "family": "Other",
+    "lambda_value": 0.05,
+    "n_train": 16345,
+    "n_validation": 5448,
+    "n_test": 1337,
+    "actions": [
+      "Mistral-7B",
+      "WizardLM-13B",
+      "Mixtral-8x7B",
+      "Yi-34B",
+      "GPT-4"
+    ],
+    "best_fixed": "GPT-4",
+    "opt_leaf": 818,
+    "opt_uses_embedding": true,
+    "opt_tree": {
+      "feature": 7,
+      "threshold": -0.1056127917766571,
+      "left": {
+        "feature": 4,
+        "threshold": -0.13093950599431992,
+        "left": {
+          "model": 3,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "right": {
+        "feature": 4,
+        "threshold": -0.33340249955654144,
+        "left": {
+          "model": 3,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "depth": 2,
+      "leaves": 4,
+      "score": 12906.186472216374
+    },
+    "surface_tree": {
+      "feature": 0,
+      "threshold": 1030.0,
+      "left": {
+        "feature": 0,
+        "threshold": 154.5,
+        "left": {
+          "model": 2,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "right": {
+        "feature": 1,
+        "threshold": 0.0008492582710459828,
+        "left": {
+          "model": 3,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "depth": 2,
+      "leaves": 4,
+      "score": 12828.79987270576
+    }
+  },
+  {
+    "family": "Other",
+    "lambda_value": 0.2,
+    "n_train": 16345,
+    "n_validation": 5448,
+    "n_test": 1337,
+    "actions": [
+      "Mistral-7B",
+      "WizardLM-13B",
+      "Mixtral-8x7B",
+      "Yi-34B",
+      "GPT-4"
+    ],
+    "best_fixed": "Yi-34B",
+    "opt_leaf": 409,
+    "opt_uses_embedding": true,
+    "opt_tree": {
+      "feature": 4,
+      "threshold": -0.0065029090642929,
+      "left": {
+        "feature": 0,
+        "threshold": 468.5,
+        "left": {
+          "model": 2,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 3,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "right": {
+        "feature": 0,
+        "threshold": 680.5,
+        "left": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 2,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "depth": 2,
+      "leaves": 4,
+      "score": 11652.027820570533
+    },
+    "surface_tree": {
+      "feature": 0,
+      "threshold": 682.0,
+      "left": {
+        "feature": 0,
+        "threshold": 158.5,
+        "left": {
+          "model": 2,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "right": {
+        "feature": 0,
+        "threshold": 735.5,
+        "left": {
+          "model": 2,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 3,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "depth": 2,
+      "leaves": 4,
+      "score": 11649.265339236317
+    }
+  },
+  {
+    "family": "Winogrande",
+    "lambda_value": 0.05,
+    "n_train": 16385,
+    "n_validation": 5463,
+    "n_test": 1267,
+    "actions": [
+      "Mistral-7B",
+      "WizardLM-13B",
+      "Mixtral-8x7B",
+      "Yi-34B",
+      "GPT-4"
+    ],
+    "best_fixed": "GPT-4",
+    "opt_leaf": 410,
+    "opt_uses_embedding": true,
+    "opt_tree": {
+      "feature": 3,
+      "threshold": 0.5,
+      "left": {
+        "feature": 7,
+        "threshold": 0.2730451077222824,
+        "left": {
+          "model": 2,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "right": {
+        "feature": 4,
+        "threshold": 0.3164214789867401,
+        "left": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 3,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "depth": 2,
+      "leaves": 4,
+      "score": 12715.263148053238
+    },
+    "surface_tree": {
+      "feature": 0,
+      "threshold": 1011.0,
+      "left": {
+        "feature": 0,
+        "threshold": 88.5,
+        "left": {
+          "model": 2,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "right": {
+        "feature": 1,
+        "threshold": 0.0008492582710459828,
+        "left": {
+          "model": 3,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "depth": 2,
+      "leaves": 4,
+      "score": 12610.875205113203
+    }
+  },
+  {
+    "family": "Winogrande",
+    "lambda_value": 0.2,
+    "n_train": 16385,
+    "n_validation": 5463,
+    "n_test": 1267,
+    "actions": [
+      "Mistral-7B",
+      "WizardLM-13B",
+      "Mixtral-8x7B",
+      "Yi-34B",
+      "GPT-4"
+    ],
+    "best_fixed": "Yi-34B",
+    "opt_leaf": 164,
+    "opt_uses_embedding": true,
+    "opt_tree": {
+      "feature": 3,
+      "threshold": 0.5,
+      "left": {
+        "feature": 7,
+        "threshold": 0.34027159214019775,
+        "left": {
+          "model": 2,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "right": {
+        "feature": 0,
+        "threshold": 727.5,
+        "left": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 3,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "depth": 2,
+      "leaves": 4,
+      "score": 11531.919670009553
+    },
+    "surface_tree": {
+      "feature": 0,
+      "threshold": 719.0,
+      "left": {
+        "feature": 0,
+        "threshold": 176.5,
+        "left": {
+          "model": 2,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 4,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "right": {
+        "feature": 3,
+        "threshold": 0.5,
+        "left": {
+          "model": 2,
+          "depth": 0,
+          "leaves": 1
+        },
+        "right": {
+          "model": 3,
+          "depth": 0,
+          "leaves": 1
+        },
+        "depth": 1,
+        "leaves": 2
+      },
+      "depth": 2,
+      "leaves": 4,
+      "score": 11529.26298890078
+    }
+  }
+]

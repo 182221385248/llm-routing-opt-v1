@@ -1,0 +1,50 @@
+{
+  "all_rows": 36481,
+  "binary_rows": 28578,
+  "excluded_nonbinary_rows": 7903,
+  "binary_tasks": 80,
+  "all_tasks": 86,
+  "excluded_nonbinary_tasks": [
+    "chinese_idioms",
+    "consensus_summary",
+    "grade-school-math",
+    "mtbench",
+    "mtbench-math",
+    "mtbench-reference"
+  ],
+  "primary_family_counts": {
+    "MMLU": 14037,
+    "HellaSwag": 10042,
+    "ARC": 1470,
+    "Other": 1337,
+    "Winogrande": 1267,
+    "MBPP": 425
+  },
+  "missing_or_invalid_scores_costs": 0,
+  "note": "V1 prepared arrays retain only prompts with valid scores and costs for all three models; exact normalized duplicates were removed in V1 (16 rows).",
+  "primary_split_sizes_seed_v1": {
+    "train": 17146,
+    "validation": 5716,
+    "test": 5716
+  },
+  "primary_split_sizes_seed_1": {
+    "train": 17146,
+    "validation": 5716,
+    "test": 5716
+  },
+  "primary_split_sizes_seed_2": {
+    "train": 17146,
+    "validation": 5716,
+    "test": 5716
+  },
+  "primary_split_sizes_seed_3": {
+    "train": 17146,
+    "validation": 5716,
+    "test": 5716
+  },
+  "primary_split_sizes_seed_4": {
+    "train": 17146,
+    "validation": 5716,
+    "test": 5716
+  }
+}

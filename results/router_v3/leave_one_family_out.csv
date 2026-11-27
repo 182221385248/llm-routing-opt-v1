@@ -1,0 +1,61 @@
+held_out_family,n_eval,lambda,method,quality,reward
+ARC,1470,0.1,OPT (features + embeddings),0.96190476,0.9140221826853313
+ARC,1470,0.1,OPT (prompt features only),0.96190476,0.914197151544484
+ARC,1470,0.1,Best fixed model (train),0.96190476,0.9138751727874704
+ARC,1470,0.1,Regress-and-compare (HAIM-style),0.95646256,0.911014744215742
+ARC,1470,0.1,RouteLLM-style classifier,0.9319728,0.9015973457948219
+ARC,1470,0.2,OPT (features + embeddings),0.9605442,0.8652124681037443
+ARC,1470,0.2,OPT (prompt features only),0.9605442,0.8661319817171155
+ARC,1470,0.2,Best fixed model (train),0.8612245,0.8537969741781539
+ARC,1470,0.2,Regress-and-compare (HAIM-style),0.9340136,0.867005582158505
+ARC,1470,0.2,RouteLLM-style classifier,0.89047617,0.8618073514426938
+HellaSwag,10042,0.1,OPT (features + embeddings),0.58484364,0.538962433924188
+HellaSwag,10042,0.1,OPT (prompt features only),0.61073494,0.5519039287955292
+HellaSwag,10042,0.1,Best fixed model (train),0.8395738,0.713003515929705
+HellaSwag,10042,0.1,Regress-and-compare (HAIM-style),0.7373033,0.6809699645769033
+HellaSwag,10042,0.1,RouteLLM-style classifier,0.8302131,0.7035572830807623
+HellaSwag,10042,0.2,OPT (features + embeddings),0.52698666,0.468160615641558
+HellaSwag,10042,0.2,OPT (prompt features only),0.48436567,0.432395430407812
+HellaSwag,10042,0.2,Best fixed model (train),0.5866361,0.5614433696344008
+HellaSwag,10042,0.2,Regress-and-compare (HAIM-style),0.6567417,0.6098949898829418
+HellaSwag,10042,0.2,RouteLLM-style classifier,0.8302131,0.576901461202353
+MBPP,425,0.1,OPT (features + embeddings),0.5552941,0.24688592719602132
+MBPP,425,0.1,OPT (prompt features only),0.4729412,0.3141737521334196
+MBPP,425,0.1,Best fixed model (train),0.6870588,0.14959150819530231
+MBPP,425,0.1,Regress-and-compare (HAIM-style),0.54588234,0.30171175236233266
+MBPP,425,0.1,RouteLLM-style classifier,0.6682353,0.15561583908494572
+MBPP,425,0.2,OPT (features + embeddings),0.4729412,0.1551405060632647
+MBPP,425,0.2,OPT (prompt features only),0.4729412,0.15540632779625096
+MBPP,425,0.2,Best fixed model (train),0.38588235,0.3597021350495894
+MBPP,425,0.2,Regress-and-compare (HAIM-style),0.47764707,0.18464138905121605
+MBPP,425,0.2,RouteLLM-style classifier,0.52,-0.08488317210509029
+MMLU,14037,0.1,OPT (features + embeddings),0.78777516,0.7456137328486871
+MMLU,14037,0.1,OPT (prompt features only),0.78777516,0.7456137328486871
+MMLU,14037,0.1,Best fixed model (train),0.81185436,0.7489116142694203
+MMLU,14037,0.1,Regress-and-compare (HAIM-style),0.78813136,0.7357498549060839
+MMLU,14037,0.1,RouteLLM-style classifier,0.74296504,0.707095243322598
+MMLU,14037,0.2,OPT (features + embeddings),0.7887725,0.6950167849688507
+MMLU,14037,0.2,OPT (prompt features only),0.7830021,0.7028597328653157
+MMLU,14037,0.2,Best fixed model (train),0.658474,0.6485581281360092
+MMLU,14037,0.2,Regress-and-compare (HAIM-style),0.7333476,0.6757957318976796
+MMLU,14037,0.2,RouteLLM-style classifier,0.72551113,0.6691161089624119
+Other,1337,0.1,OPT (features + embeddings),0.4697083,0.3894455253041867
+Other,1337,0.1,OPT (prompt features only),0.45474944,0.4071827815632933
+Other,1337,0.1,Best fixed model (train),0.56394917,0.3292829899139831
+Other,1337,0.1,Regress-and-compare (HAIM-style),0.34629768,0.32813896890238475
+Other,1337,0.1,RouteLLM-style classifier,0.5684368,0.3410858986855233
+Other,1337,0.2,OPT (features + embeddings),0.23635004,0.21564308120311318
+Other,1337,0.2,OPT (prompt features only),0.45175767,0.36499650198588635
+Other,1337,0.2,Best fixed model (train),0.24308152,0.22417421160243603
+Other,1337,0.2,Regress-and-compare (HAIM-style),0.32909498,0.30877219312585447
+Other,1337,0.2,RouteLLM-style classifier,0.4727001,0.23833696550205033
+Winogrande,1267,0.1,OPT (features + embeddings),0.5524862,0.550640587331093
+Winogrande,1267,0.1,OPT (prompt features only),0.7916338,0.7662853073029967
+Winogrande,1267,0.1,Best fixed model (train),0.8192581,0.7912733698237052
+Winogrande,1267,0.1,Regress-and-compare (HAIM-style),0.5682715,0.5644863256562377
+Winogrande,1267,0.1,RouteLLM-style classifier,0.8192581,0.7910440008492963
+Winogrande,1267,0.2,OPT (features + embeddings),0.5524862,0.5487949868168822
+Winogrande,1267,0.2,OPT (prompt features only),0.77821624,0.7305211139586607
+Winogrande,1267,0.2,Best fixed model (train),0.629045,0.6248465327838892
+Winogrande,1267,0.2,Regress-and-compare (HAIM-style),0.554854,0.5510293779286471
+Winogrande,1267,0.2,RouteLLM-style classifier,0.7813733,0.7371817806573798

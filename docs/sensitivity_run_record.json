@@ -1,0 +1,38 @@
+{
+  "status": "complete",
+  "lambdas": [
+    0.05,
+    0.2
+  ],
+  "rows": 60,
+  "runtime_seconds": 70.05650782585144,
+  "reproduction_max_abs_error": {
+    "quality": 0.03529411165969848,
+    "reward": 0.053299498973194914
+  },
+  "verified_methods_max_abs_error": {
+    "quality": 2.952041622261703e-08,
+    "reward": 4.3909986757739716e-11
+  },
+  "baseline_reproduction_warning": true,
+  "source_hashes": {
+    "data/routerbench/routerbench_v3_export.npz": "2571982300f84b4c079c9c163dec9191df382b428a2ee32e06be61ee1cb0f7ec",
+    "results/router_v1/split_manifest.csv": "b53effeee5f15829f222d0ff481015a548623bf343a7acc71f3fcff68995554b",
+    "results/router_v3/leave_one_family_out.csv": "05e5c1473fc9a55cede810ac4d36c0eb584301a92acb4133322d0881b5e6f759",
+    "router_v3/data.py": "bfb585d25e46fc0a535c976502095a2ae7147ed6255421417c7e4a6bfb36d17b",
+    "router_v3/figures.py": "477891257d1c90bc56283a3a38eacc75eddcad195f0b90d709cbfd82785c5a12",
+    "router_v3/impute.py": "951537bccff65c75332d8e175b92dee7a4d4cfc0b99001cb5ef0034cedbe7689",
+    "router_v3/routers.py": "55822bac7e4a3b42e7eb46cd1a58fc0579d3cca9b646884be670af8576368156",
+    "router_v3/run.py": "37d6c3e9d42eca174291b9e4d1cc021a9ff05d9f96aa87f600a428f1ebb2b0a2",
+    "router_v3/tree.py": "45e3743b1e494922abc2726ebdc936920a4335b7c873e363af3637739e70ce08"
+  },
+  "python": "3.12.1",
+  "repeat_run_max_reward_difference": 0.0,
+  "versions": {
+    "sklearn": "1.8.0",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1"
+  },
+  "baseline_reproduction_note": "The six Regress-and-compare rows at lambda=.2 differ from the historical CSV. The cause remains unresolved. All new-run methods reproduce across the two current executions. The 24 historical rows for OPT variants, best fixed and classifier reproduce within 1e-6. Conclusions compare OPT to best fixed and do not rely on regress-and-compare.",
+  "note": "Portable copy of the audit record. Source hash keys changed from local absolute paths to repository-relative paths; hashes and metrics are unchanged."
+}

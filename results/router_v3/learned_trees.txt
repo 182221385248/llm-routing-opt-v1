@@ -1,0 +1,705 @@
+## seed v1 | lambda 0.0 | min leaf 1715 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')]
+if embedding_pc1 <= 0.1992:
+    -> GPT-4
+else:
+    if embedding_pc5 <= -0.03949:
+        -> Yi-34B
+    else:
+        -> GPT-4
+-- prompt-features-only OPT:
+-> GPT-4
+
+## seed v1 | lambda 0.025 | min leaf 858 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')]
+if embedding_pc5 <= -0.07684:
+    if embedding_pc1 <= 0.1036:
+        -> GPT-4
+    else:
+        -> Yi-34B
+else:
+    if embedding_pc1 <= 0.3822:
+        -> GPT-4
+    else:
+        -> Yi-34B
+-- prompt-features-only OPT:
+-> GPT-4
+
+## seed v1 | lambda 0.05 | min leaf 858 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')] | OPERATING POINT
+if embedding_pc5 <= -0.06759:
+    if embedding_pc1 <= 0.1453:
+        -> GPT-4
+    else:
+        -> Yi-34B
+else:
+    if embedding_pc1 <= 0.3362:
+        -> GPT-4
+    else:
+        -> Yi-34B
+-- prompt-features-only OPT:
+if prompt_characters <= 1023:
+    if prompt_characters <= 152.5:
+        -> Mixtral-8x7B
+    else:
+        -> GPT-4
+else:
+    if digit_proportion <= 0.0008493:
+        -> Yi-34B
+    else:
+        -> GPT-4
+
+## seed v1 | lambda 0.1 | min leaf 172 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')]
+if embedding_pc1 <= 0.137:
+    if prompt_characters <= 150:
+        -> Mixtral-8x7B
+    else:
+        -> GPT-4
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+-- prompt-features-only OPT:
+if prompt_characters <= 915:
+    if prompt_characters <= 152.5:
+        -> Mixtral-8x7B
+    else:
+        -> GPT-4
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+
+## seed v1 | lambda 0.2 | min leaf 172 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')]
+if prompt_characters <= 731.8:
+    if prompt_characters <= 158.5:
+        -> Mixtral-8x7B
+    else:
+        -> GPT-4
+else:
+    if embedding_pc2 <= -0.2397:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+-- prompt-features-only OPT:
+if prompt_characters <= 731.8:
+    if prompt_characters <= 158.5:
+        -> Mixtral-8x7B
+    else:
+        -> GPT-4
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+
+## seed v1 | lambda 0.4 | min leaf 172 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')]
+if multiple_choice_indicator <= 0.5:
+    if embedding_pc1 <= -0.02775:
+        -> GPT-4
+    else:
+        -> Mixtral-8x7B
+else:
+    if embedding_pc5 <= 0.3212:
+        -> Yi-34B
+    else:
+        -> Mixtral-8x7B
+-- prompt-features-only OPT:
+if prompt_characters <= 230:
+    if prompt_characters <= 174.5:
+        -> Mixtral-8x7B
+    else:
+        -> GPT-4
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+
+## seed v1 | lambda 0.8 | min leaf 1715 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')]
+if embedding_pc5 <= -0.00431:
+    if embedding_pc3 <= 0.1774:
+        -> Yi-34B
+    else:
+        -> Mixtral-8x7B
+else:
+    if embedding_pc2 <= -0.1272:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+-- prompt-features-only OPT:
+if prompt_characters <= 386:
+    if digit_proportion <= 0.00424:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+
+## seed 1 | lambda 0.0 | min leaf 172 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')]
+if prompt_characters <= 993:
+    if embedding_pc1 <= 0.3579:
+        -> GPT-4
+    else:
+        -> Yi-34B
+else:
+    if embedding_pc5 <= -0.084:
+        -> Yi-34B
+    else:
+        -> GPT-4
+-- prompt-features-only OPT:
+-> GPT-4
+
+## seed 1 | lambda 0.025 | min leaf 172 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')]
+if embedding_pc5 <= -0.03342:
+    if prompt_characters <= 921.5:
+        -> GPT-4
+    else:
+        -> Yi-34B
+else:
+    if embedding_pc1 <= 0.442:
+        -> GPT-4
+    else:
+        -> Yi-34B
+-- prompt-features-only OPT:
+-> GPT-4
+
+## seed 1 | lambda 0.05 | min leaf 858 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')] | OPERATING POINT
+if embedding_pc5 <= -0.03342:
+    if prompt_characters <= 921.5:
+        -> GPT-4
+    else:
+        -> Yi-34B
+else:
+    if embedding_pc1 <= 0.3192:
+        -> GPT-4
+    else:
+        -> Yi-34B
+-- prompt-features-only OPT:
+if prompt_characters <= 1009:
+    -> GPT-4
+else:
+    if digit_proportion <= 0.0004185:
+        -> Yi-34B
+    else:
+        -> GPT-4
+
+## seed 1 | lambda 0.1 | min leaf 858 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')]
+if prompt_characters <= 471.2:
+    if embedding_pc1 <= 0.007177:
+        -> GPT-4
+    else:
+        -> Mixtral-8x7B
+else:
+    if embedding_pc1 <= 0.1302:
+        -> GPT-4
+    else:
+        -> Yi-34B
+-- prompt-features-only OPT:
+if prompt_characters <= 920:
+    if prompt_characters <= 144.5:
+        -> Mixtral-8x7B
+    else:
+        -> GPT-4
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+
+## seed 1 | lambda 0.2 | min leaf 858 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')]
+if prompt_characters <= 772:
+    if embedding_pc1 <= 0.02134:
+        -> GPT-4
+    else:
+        -> Mixtral-8x7B
+else:
+    if embedding_pc2 <= -0.18:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+-- prompt-features-only OPT:
+if prompt_characters <= 772:
+    if prompt_characters <= 168.5:
+        -> Mixtral-8x7B
+    else:
+        -> GPT-4
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+
+## seed 1 | lambda 0.4 | min leaf 172 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')]
+if multiple_choice_indicator <= 0.5:
+    if embedding_pc1 <= -0.09757:
+        -> GPT-4
+    else:
+        -> Mixtral-8x7B
+else:
+    if embedding_pc5 <= 0.3233:
+        -> Yi-34B
+    else:
+        -> Mixtral-8x7B
+-- prompt-features-only OPT:
+if prompt_characters <= 228:
+    if prompt_characters <= 172.5:
+        -> Mixtral-8x7B
+    else:
+        -> GPT-4
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+
+## seed 1 | lambda 0.8 | min leaf 858 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')]
+if prompt_characters <= 628:
+    if embedding_pc1 <= -0.01851:
+        -> Yi-34B
+    else:
+        -> Mixtral-8x7B
+else:
+    if embedding_pc2 <= -0.1533:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+-- prompt-features-only OPT:
+if prompt_characters <= 379:
+    if digit_proportion <= 0.00794:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+
+## seed 2 | lambda 0.0 | min leaf 858 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')]
+if embedding_pc1 <= 0.1483:
+    -> GPT-4
+else:
+    if embedding_pc5 <= -0.06232:
+        -> Yi-34B
+    else:
+        -> GPT-4
+-- prompt-features-only OPT:
+-> GPT-4
+
+## seed 2 | lambda 0.025 | min leaf 1715 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')]
+if embedding_pc1 <= 0.1738:
+    -> GPT-4
+else:
+    if embedding_pc5 <= -0.02012:
+        -> Yi-34B
+    else:
+        -> GPT-4
+-- prompt-features-only OPT:
+-> GPT-4
+
+## seed 2 | lambda 0.05 | min leaf 858 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')] | OPERATING POINT
+if embedding_pc5 <= -0.03621:
+    if prompt_characters <= 864.5:
+        -> GPT-4
+    else:
+        -> Yi-34B
+else:
+    if embedding_pc1 <= 0.3206:
+        -> GPT-4
+    else:
+        -> Yi-34B
+-- prompt-features-only OPT:
+if prompt_characters <= 1127:
+    if prompt_characters <= 1016:
+        -> GPT-4
+    else:
+        -> Yi-34B
+else:
+    if digit_proportion <= 0.001543:
+        -> Yi-34B
+    else:
+        -> GPT-4
+
+## seed 2 | lambda 0.1 | min leaf 429 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')]
+if prompt_characters <= 916:
+    if prompt_characters <= 161.5:
+        -> Mixtral-8x7B
+    else:
+        -> GPT-4
+else:
+    if embedding_pc2 <= -0.1992:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+-- prompt-features-only OPT:
+if prompt_characters <= 916:
+    if prompt_characters <= 152.5:
+        -> Mixtral-8x7B
+    else:
+        -> GPT-4
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+
+## seed 2 | lambda 0.2 | min leaf 429 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')]
+if embedding_pc1 <= 0.002025:
+    if prompt_characters <= 833.5:
+        -> GPT-4
+    else:
+        -> Yi-34B
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+-- prompt-features-only OPT:
+if prompt_characters <= 779.2:
+    if prompt_characters <= 158.5:
+        -> Mixtral-8x7B
+    else:
+        -> GPT-4
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+
+## seed 2 | lambda 0.4 | min leaf 429 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')]
+if multiple_choice_indicator <= 0.5:
+    if embedding_pc1 <= 0.007121:
+        -> GPT-4
+    else:
+        -> Mixtral-8x7B
+else:
+    if embedding_pc3 <= 0.2313:
+        -> Yi-34B
+    else:
+        -> Mixtral-8x7B
+-- prompt-features-only OPT:
+if prompt_characters <= 220:
+    if prompt_characters <= 168.5:
+        -> Mixtral-8x7B
+    else:
+        -> GPT-4
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+
+## seed 2 | lambda 0.8 | min leaf 1715 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')]
+if embedding_pc5 <= 0.03317:
+    if embedding_pc3 <= 0.1871:
+        -> Yi-34B
+    else:
+        -> Mixtral-8x7B
+else:
+    if embedding_pc2 <= -0.1303:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+-- prompt-features-only OPT:
+if prompt_characters <= 411:
+    if prompt_characters <= 161.5:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+
+## seed 3 | lambda 0.0 | min leaf 1715 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')]
+if embedding_pc1 <= 0.1749:
+    -> GPT-4
+else:
+    if embedding_pc5 <= -0.0414:
+        -> Yi-34B
+    else:
+        -> GPT-4
+-- prompt-features-only OPT:
+if prompt_characters <= 1205:
+    if prompt_characters <= 1186:
+        -> GPT-4
+    else:
+        -> Yi-34B
+else:
+    -> GPT-4
+
+## seed 3 | lambda 0.025 | min leaf 1715 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')]
+if embedding_pc4 <= 0.01389:
+    if embedding_pc1 <= 0.2623:
+        -> GPT-4
+    else:
+        -> Yi-34B
+else:
+    -> GPT-4
+-- prompt-features-only OPT:
+if prompt_characters <= 1105:
+    if prompt_characters <= 1078:
+        -> GPT-4
+    else:
+        -> Yi-34B
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> Mixtral-8x7B
+    else:
+        -> GPT-4
+
+## seed 3 | lambda 0.05 | min leaf 172 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')] | OPERATING POINT
+if embedding_pc4 <= 0.06096:
+    if embedding_pc1 <= 0.1795:
+        -> GPT-4
+    else:
+        -> Yi-34B
+else:
+    if prompt_characters <= 169.5:
+        -> Mixtral-8x7B
+    else:
+        -> GPT-4
+-- prompt-features-only OPT:
+if prompt_characters <= 998:
+    if prompt_characters <= 103.5:
+        -> Mixtral-8x7B
+    else:
+        -> GPT-4
+else:
+    if digit_proportion <= 0.0008741:
+        -> Yi-34B
+    else:
+        -> GPT-4
+
+## seed 3 | lambda 0.1 | min leaf 172 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')]
+if embedding_pc1 <= 0.1272:
+    if prompt_characters <= 156.5:
+        -> Mixtral-8x7B
+    else:
+        -> GPT-4
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+-- prompt-features-only OPT:
+if prompt_characters <= 873:
+    if prompt_characters <= 160.5:
+        -> Mixtral-8x7B
+    else:
+        -> GPT-4
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+
+## seed 3 | lambda 0.2 | min leaf 858 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')]
+if prompt_characters <= 470.2:
+    if embedding_pc1 <= 0.001952:
+        -> GPT-4
+    else:
+        -> Mixtral-8x7B
+else:
+    if prompt_characters <= 806.5:
+        -> GPT-4
+    else:
+        -> Yi-34B
+-- prompt-features-only OPT:
+if prompt_characters <= 792:
+    if prompt_characters <= 168.5:
+        -> Mixtral-8x7B
+    else:
+        -> GPT-4
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+
+## seed 3 | lambda 0.4 | min leaf 429 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')]
+if multiple_choice_indicator <= 0.5:
+    if embedding_pc1 <= -0.02727:
+        -> GPT-4
+    else:
+        -> Mixtral-8x7B
+else:
+    if embedding_pc5 <= 0.2982:
+        -> Yi-34B
+    else:
+        -> Mixtral-8x7B
+-- prompt-features-only OPT:
+if prompt_characters <= 230:
+    if prompt_characters <= 172.5:
+        -> Mixtral-8x7B
+    else:
+        -> GPT-4
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+
+## seed 3 | lambda 0.8 | min leaf 1715 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')]
+if prompt_characters <= 610:
+    if embedding_pc1 <= -0.02763:
+        -> Yi-34B
+    else:
+        -> Mixtral-8x7B
+else:
+    if embedding_pc2 <= -0.1297:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+-- prompt-features-only OPT:
+if prompt_characters <= 398:
+    if digit_proportion <= 0.002581:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+
+## seed 4 | lambda 0.0 | min leaf 1715 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')]
+if prompt_characters <= 1013:
+    -> GPT-4
+else:
+    if embedding_pc5 <= -0.01735:
+        -> Yi-34B
+    else:
+        -> GPT-4
+-- prompt-features-only OPT:
+-> GPT-4
+
+## seed 4 | lambda 0.025 | min leaf 1715 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')]
+if embedding_pc5 <= -0.01842:
+    if embedding_pc1 <= -0.1672:
+        -> Yi-34B
+    else:
+        -> GPT-4
+else:
+    -> GPT-4
+-- prompt-features-only OPT:
+-> GPT-4
+
+## seed 4 | lambda 0.05 | min leaf 858 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')] | OPERATING POINT
+if embedding_pc5 <= -0.05698:
+    if prompt_characters <= 840:
+        -> GPT-4
+    else:
+        -> Yi-34B
+else:
+    if embedding_pc1 <= -0.3353:
+        -> Yi-34B
+    else:
+        -> GPT-4
+-- prompt-features-only OPT:
+if prompt_characters <= 1013:
+    if prompt_characters <= 90.5:
+        -> Mixtral-8x7B
+    else:
+        -> GPT-4
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+
+## seed 4 | lambda 0.1 | min leaf 429 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')]
+if prompt_characters <= 903.6:
+    if prompt_characters <= 160.5:
+        -> Mixtral-8x7B
+    else:
+        -> GPT-4
+else:
+    if embedding_pc2 <= -0.2518:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+-- prompt-features-only OPT:
+if prompt_characters <= 903.6:
+    if prompt_characters <= 152.5:
+        -> Mixtral-8x7B
+    else:
+        -> GPT-4
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+
+## seed 4 | lambda 0.2 | min leaf 172 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')]
+if prompt_characters <= 790.2:
+    if prompt_characters <= 152.5:
+        -> Mixtral-8x7B
+    else:
+        -> GPT-4
+else:
+    if embedding_pc2 <= -0.2518:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+-- prompt-features-only OPT:
+if prompt_characters <= 790.2:
+    if prompt_characters <= 152.5:
+        -> Mixtral-8x7B
+    else:
+        -> GPT-4
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+
+## seed 4 | lambda 0.4 | min leaf 429 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')]
+if multiple_choice_indicator <= 0.5:
+    if embedding_pc1 <= 0.006384:
+        -> Mixtral-8x7B
+    else:
+        -> GPT-4
+else:
+    if embedding_pc5 <= 0.2835:
+        -> Yi-34B
+    else:
+        -> Mixtral-8x7B
+-- prompt-features-only OPT:
+if prompt_characters <= 220:
+    if prompt_characters <= 162.5:
+        -> Mixtral-8x7B
+    else:
+        -> GPT-4
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+
+## seed 4 | lambda 0.8 | min leaf 1715 | actions [np.str_('Mistral-7B'), np.str_('WizardLM-13B'), np.str_('Mixtral-8x7B'), np.str_('Yi-34B'), np.str_('GPT-4')]
+if prompt_characters <= 596:
+    if embedding_pc1 <= 0.02332:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+else:
+    if embedding_pc2 <= -0.1372:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+-- prompt-features-only OPT:
+if prompt_characters <= 350:
+    if prompt_characters <= 152.5:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> Mixtral-8x7B
+    else:
+        -> Yi-34B

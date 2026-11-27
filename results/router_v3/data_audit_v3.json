@@ -1,0 +1,89 @@
+{
+  "rows_after_dedup": 36481,
+  "models": [
+    "WizardLM-13B",
+    "Claude-Instant",
+    "Claude-1",
+    "Claude-2",
+    "GPT-3.5",
+    "GPT-4",
+    "CodeLlama-34B",
+    "Llama-2-70B",
+    "Mistral-7B",
+    "Mixtral-8x7B",
+    "Yi-34B"
+  ],
+  "missing_score_cells": 0,
+  "missing_cells_per_model": {
+    "WizardLM-13B": 0,
+    "Claude-Instant": 0,
+    "Claude-1": 0,
+    "Claude-2": 0,
+    "GPT-3.5": 0,
+    "GPT-4": 0,
+    "CodeLlama-34B": 0,
+    "Llama-2-70B": 0,
+    "Mistral-7B": 0,
+    "Mixtral-8x7B": 0,
+    "Yi-34B": 0
+  },
+  "binary_complete_rows": 28578,
+  "model_mean_quality_cost_primary": {
+    "WizardLM-13B": [
+      0.40930086374282837,
+      0.049672674784799496
+    ],
+    "Claude-Instant": [
+      0.5899643301963806,
+      0.1382947162152705
+    ],
+    "Claude-1": [
+      0.6250262260437012,
+      1.3841808384071665
+    ],
+    "Claude-2": [
+      0.6284904479980469,
+      1.430549093708447
+    ],
+    "GPT-3.5": [
+      0.6229966878890991,
+      0.167144026873819
+    ],
+    "GPT-4": [
+      0.8161872625350952,
+      1.8648859262369657
+    ],
+    "CodeLlama-34B": [
+      0.12912030518054962,
+      0.1275245402757366
+    ],
+    "Llama-2-70B": [
+      0.2730422019958496,
+      0.15130080831408776
+    ],
+    "Mistral-7B": [
+      0.273777037858963,
+      0.03308451256211072
+    ],
+    "Mixtral-8x7B": [
+      0.5524529218673706,
+      0.09948964938064245
+    ],
+    "Yi-34B": [
+      0.6736650466918945,
+      0.13175931135838756
+    ]
+  },
+  "pareto_frontier_v1_split": [
+    "Mistral-7B",
+    "WizardLM-13B",
+    "Mixtral-8x7B",
+    "Yi-34B",
+    "GPT-4"
+  ],
+  "split_sizes_v1": {
+    "tr": 17146,
+    "va": 5716,
+    "te": 5716
+  }
+}

@@ -1,0 +1,225 @@
+population,lambda,comparison,metric,mean_difference,ci95_low,ci95_high
+primary_binary,0.0,OPT minus Best fixed (train),quality,0.0,0.0,0.0
+primary_binary,0.0,OPT minus Best fixed (train),cost_per_1000_usd,0.0,0.0,0.0
+primary_binary,0.0,OPT minus Best fixed (train),reward,0.0,0.0,0.0
+primary_binary,0.0,OPT minus Always GPT-4,quality,0.0,0.0,0.0
+primary_binary,0.0,OPT minus Always GPT-4,cost_per_1000_usd,0.0,0.0,0.0
+primary_binary,0.0,OPT minus Always GPT-4,reward,0.0,0.0,0.0
+primary_binary,0.0,OPT minus Greedy tree,quality,0.0,0.0,0.0
+primary_binary,0.0,OPT minus Greedy tree,cost_per_1000_usd,0.0,0.0,0.0
+primary_binary,0.0,OPT minus Greedy tree,reward,0.0,0.0,0.0
+primary_binary,0.0,OPT minus Regress-and-compare,quality,0.0003498950314905528,-0.0003498950314905528,0.0010496850944716584
+primary_binary,0.0,OPT minus Regress-and-compare,cost_per_1000_usd,0.03550682295311407,0.028811933170048987,0.04405909639608117
+primary_binary,0.0,OPT minus Regress-and-compare,reward,0.0003498950314905528,-0.0003498950314905528,0.0010496850944716584
+primary_binary,0.0,OPT minus Label tree (CART),quality,0.2685444366689993,0.2559482155353394,0.2823652904128761
+primary_binary,0.0,OPT minus Label tree (CART),cost_per_1000_usd,1.773122533240028,1.7541330292162352,1.7928422821903431
+primary_binary,0.0,OPT minus Label tree (CART),reward,0.2685444366689993,0.2559482155353394,0.2823652904128761
+primary_binary,0.025,OPT minus Best fixed (train),quality,0.0,0.0,0.0
+primary_binary,0.025,OPT minus Best fixed (train),cost_per_1000_usd,0.0,0.0,0.0
+primary_binary,0.025,OPT minus Best fixed (train),reward,0.0,0.0,0.0
+primary_binary,0.025,OPT minus Always GPT-4,quality,0.0,0.0,0.0
+primary_binary,0.025,OPT minus Always GPT-4,cost_per_1000_usd,0.0,0.0,0.0
+primary_binary,0.025,OPT minus Always GPT-4,reward,0.0,0.0,0.0
+primary_binary,0.025,OPT minus Greedy tree,quality,0.0,0.0,0.0
+primary_binary,0.025,OPT minus Greedy tree,cost_per_1000_usd,0.0,0.0,0.0
+primary_binary,0.025,OPT minus Greedy tree,reward,0.0,0.0,0.0
+primary_binary,0.025,OPT minus Regress-and-compare,quality,0.0015745276417074878,0.0001749475157452764,0.002974107767669699
+primary_binary,0.025,OPT minus Regress-and-compare,cost_per_1000_usd,0.13073061581525544,0.11205581263121064,0.15099674685094472
+primary_binary,0.025,OPT minus Regress-and-compare,reward,-0.00018203091781749593,-0.0016314121930143968,0.0013416282430859326
+primary_binary,0.025,OPT minus Label tree (CART),quality,0.2685444366689993,0.2559482155353394,0.2823652904128761
+primary_binary,0.025,OPT minus Label tree (CART),cost_per_1000_usd,1.773122533240028,1.7541330292162352,1.7928422821903431
+primary_binary,0.025,OPT minus Label tree (CART),reward,0.24471992132172332,0.23214424846045545,0.25842455563268785
+primary_binary,0.05,OPT minus Best fixed (train),quality,0.0005248425472358292,-0.0008747375787263821,0.0019244226731980406
+primary_binary,0.05,OPT minus Best fixed (train),cost_per_1000_usd,-0.10556070678796362,-0.11268411039188243,-0.0989496544786564
+primary_binary,0.05,OPT minus Best fixed (train),reward,0.003361569994767164,0.0019284512207056708,0.0047793143957519015
+primary_binary,0.05,OPT minus Always GPT-4,quality,0.0005248425472358292,-0.0008747375787263821,0.0019244226731980406
+primary_binary,0.05,OPT minus Always GPT-4,cost_per_1000_usd,-0.10556070678796362,-0.11268411039188243,-0.0989496544786564
+primary_binary,0.05,OPT minus Always GPT-4,reward,0.003361569994767164,0.0019284512207056708,0.0047793143957519015
+primary_binary,0.05,OPT minus Greedy tree,quality,0.0005248425472358292,-0.0008747375787263821,0.0019244226731980406
+primary_binary,0.05,OPT minus Greedy tree,cost_per_1000_usd,-0.10556070678796362,-0.11268411039188243,-0.0989496544786564
+primary_binary,0.05,OPT minus Greedy tree,reward,0.003361569994767164,0.0019284512207056708,0.0047793143957519015
+primary_binary,0.05,OPT minus Regress-and-compare,quality,0.0019244226731980406,0.0001749475157452764,0.003673897830650805
+primary_binary,0.05,OPT minus Regress-and-compare,cost_per_1000_usd,0.13470290412876137,0.11625605930720784,0.15217650192442267
+primary_binary,0.05,OPT minus Regress-and-compare,reward,-0.0016954415455190833,-0.0034560249249382595,0.00014777916976272453
+primary_binary,0.05,OPT minus Label tree (CART),quality,0.26906927921623514,0.2564730580825752,0.28254461161651506
+primary_binary,0.05,OPT minus Label tree (CART),cost_per_1000_usd,1.6675618264520644,1.6489289651854446,1.6862696326102171
+primary_binary,0.05,OPT minus Label tree (CART),reward,0.22425697596921448,0.21161441026569489,0.23766464226879472
+primary_binary,0.1,OPT minus Best fixed (train),quality,0.0005248425472358292,-0.0008747375787263821,0.0019244226731980406
+primary_binary,0.1,OPT minus Best fixed (train),cost_per_1000_usd,-0.10556070678796362,-0.11268411039188243,-0.0989496544786564
+primary_binary,0.1,OPT minus Best fixed (train),reward,0.006198297442298498,0.0047048686715737515,0.007701294731730585
+primary_binary,0.1,OPT minus Always GPT-4,quality,0.0005248425472358292,-0.0008747375787263821,0.0019244226731980406
+primary_binary,0.1,OPT minus Always GPT-4,cost_per_1000_usd,-0.10556070678796362,-0.11268411039188243,-0.0989496544786564
+primary_binary,0.1,OPT minus Always GPT-4,reward,0.006198297442298498,0.0047048686715737515,0.007701294731730585
+primary_binary,0.1,OPT minus Greedy tree,quality,0.0,0.0,0.0
+primary_binary,0.1,OPT minus Greedy tree,cost_per_1000_usd,0.0,0.0,0.0
+primary_binary,0.1,OPT minus Greedy tree,reward,0.0,0.0,0.0
+primary_binary,0.1,OPT minus Regress-and-compare,quality,0.005948215535339398,0.0034989503149055285,0.008572428271518544
+primary_binary,0.1,OPT minus Regress-and-compare,cost_per_1000_usd,0.2460407277816655,0.22629612928621412,0.2636526968159552
+primary_binary,0.1,OPT minus Regress-and-compare,reward,-0.007275464126275344,-0.009854245092525029,-0.004553142994038914
+primary_binary,0.1,OPT minus Label tree (CART),quality,0.26906927921623514,0.2564730580825752,0.28254461161651506
+primary_binary,0.1,OPT minus Label tree (CART),cost_per_1000_usd,1.6675618264520644,1.6489289651854446,1.6862696326102171
+primary_binary,0.1,OPT minus Label tree (CART),reward,0.17944467272219383,0.16686617957700292,0.1927892809984487
+primary_binary,0.2,OPT minus Best fixed (train),quality,-0.03603918824352694,-0.042337298810356895,-0.030090972708187544
+primary_binary,0.2,OPT minus Best fixed (train),cost_per_1000_usd,-0.5987606717984605,-0.6218542818404478,-0.5742863672148355
+primary_binary,0.2,OPT minus Best fixed (train),reward,0.028322670780579744,0.02220849192155194,0.03430266178861556
+primary_binary,0.2,OPT minus Always GPT-4,quality,-0.03603918824352694,-0.042337298810356895,-0.030090972708187544
+primary_binary,0.2,OPT minus Always GPT-4,cost_per_1000_usd,-0.5987606717984605,-0.6218542818404478,-0.5742863672148355
+primary_binary,0.2,OPT minus Always GPT-4,reward,0.028322670780579744,0.02220849192155194,0.03430266178861556
+primary_binary,0.2,OPT minus Greedy tree,quality,0.0400629811056683,0.0341147655703289,0.04583624912526242
+primary_binary,0.2,OPT minus Greedy tree,cost_per_1000_usd,0.35835076976906927,0.33806660251924425,0.3783725944716585
+primary_binary,0.2,OPT minus Greedy tree,reward,0.0015432138407598173,-0.004048806109330846,0.007093871867309492
+primary_binary,0.2,OPT minus Regress-and-compare,quality,0.021518544436669,0.013296011196641007,0.02939118264520644
+primary_binary,0.2,OPT minus Regress-and-compare,cost_per_1000_usd,0.20599538138558435,0.18398019944016794,0.22757022043386985
+primary_binary,0.2,OPT minus Regress-and-compare,reward,-0.000624268745320883,-0.008610876000297146,0.007061773131486043
+primary_binary,0.2,OPT minus Label tree (CART),quality,0.23250524842547235,0.21973407977606718,0.24615115465360393
+primary_binary,0.2,OPT minus Label tree (CART),cost_per_1000_usd,1.1743618614415676,1.1547140762771169,1.1930005370888734
+primary_binary,0.2,OPT minus Label tree (CART),reward,0.10627098467137118,0.09376866420829014,0.11976672949645371
+primary_binary,0.4,OPT minus Best fixed (train),quality,0.0,0.0,0.0
+primary_binary,0.4,OPT minus Best fixed (train),cost_per_1000_usd,0.0,0.0,0.0
+primary_binary,0.4,OPT minus Best fixed (train),reward,0.0,0.0,0.0
+primary_binary,0.4,OPT minus Always GPT-4,quality,-0.19909027291812456,-0.21186144156752973,-0.18596483554933524
+primary_binary,0.4,OPT minus Always GPT-4,cost_per_1000_usd,-1.7051945416375087,-1.724372891882435,-1.6864732942617213
+primary_binary,0.4,OPT minus Always GPT-4,reward,0.16749856922443562,0.15457240500559388,0.18104543168055823
+primary_binary,0.4,OPT minus Greedy tree,quality,0.0,0.0,0.0
+primary_binary,0.4,OPT minus Greedy tree,cost_per_1000_usd,0.0,0.0,0.0
+primary_binary,0.4,OPT minus Greedy tree,reward,0.0,0.0,0.0
+primary_binary,0.4,OPT minus Regress-and-compare,quality,-0.02099370188943317,-0.026242127361791462,-0.0155703289013296
+primary_binary,0.4,OPT minus Regress-and-compare,cost_per_1000_usd,-0.07938072078376489,-0.08667203289013295,-0.07162617739678097
+primary_binary,0.4,OPT minus Regress-and-compare,reward,-0.003928149654778915,-0.009358102064646887,0.001631217220977131
+primary_binary,0.4,OPT minus Label tree (CART),quality,0.06945416375087474,0.05527904128761371,0.08450402379286212
+primary_binary,0.4,OPT minus Label tree (CART),cost_per_1000_usd,0.06792799160251924,0.06720444104268719,0.06861883659902028
+primary_binary,0.4,OPT minus Label tree (CART),reward,0.054850760337019175,0.04056081584026367,0.06997955294257606
+primary_binary,0.8,OPT minus Best fixed (train),quality,-0.006648005598320504,-0.012771168649405178,-0.0006954163750874975
+primary_binary,0.8,OPT minus Best fixed (train),cost_per_1000_usd,-0.014934604618614417,-0.01578880510846746,-0.014110830125962214
+primary_binary,0.8,OPT minus Best fixed (train),reward,-0.00022661580224802785,-0.006310879011391193,0.005730855769472868
+primary_binary,0.8,OPT minus Always GPT-4,quality,-0.20573827851644508,-0.21833449965010496,-0.19226294611616518
+primary_binary,0.8,OPT minus Always GPT-4,cost_per_1000_usd,-1.7201291462561232,-1.7394977213086076,-1.701343216410077
+primary_binary,0.8,OPT minus Always GPT-4,reward,0.5338607955647477,0.5187582979445523,0.547895063026937
+primary_binary,0.8,OPT minus Greedy tree,quality,-0.006648005598320504,-0.012771168649405178,-0.0006954163750874975
+primary_binary,0.8,OPT minus Greedy tree,cost_per_1000_usd,-0.014934604618614417,-0.01578880510846746,-0.014110830125962214
+primary_binary,0.8,OPT minus Greedy tree,reward,-0.00022661580224802785,-0.006310879011391193,0.005730855769472868
+primary_binary,0.8,OPT minus Regress-and-compare,quality,-0.00437368789363191,-0.010671798460461861,0.002099370188943317
+primary_binary,0.8,OPT minus Regress-and-compare,cost_per_1000_usd,-0.0024796361091672494,-0.0034584893282015392,-0.0016092284814555667
+primary_binary,0.8,OPT minus Regress-and-compare,reward,-0.0033075257543588384,-0.00959638954050584,0.003292334728414234
+primary_binary,0.8,OPT minus Label tree (CART),quality,0.06280615815255423,0.049505773268019596,0.07680195941217635
+primary_binary,0.8,OPT minus Label tree (CART),cost_per_1000_usd,0.05299338698390482,0.0520517722183345,0.05389844384184744
+primary_binary,0.8,OPT minus Label tree (CART),reward,0.040020741120915575,0.02677734599543421,0.053932000646384905
+primary_binary,0.0,OPT minus Random mixture,reward,0.0,0.0,0.0
+primary_binary,0.025,OPT minus Random mixture,reward,0.0,0.0,0.0
+primary_binary,0.05,OPT minus Random mixture,reward,0.005801609665197127,0.00437209163071567,0.0072411690764045845
+primary_binary,0.1,OPT minus Random mixture,reward,0.00790881505545561,0.006414210650945054,0.009404133697333446
+primary_binary,0.2,OPT minus Random mixture,reward,0.03119941706689275,0.02561475259168868,0.03633362910784785
+primary_binary,0.4,OPT minus Random mixture,reward,0.0,0.0,0.0
+primary_binary,0.8,OPT minus Random mixture,reward,0.005849918316837031,0.00041733747903994594,0.011405216864200438
+secondary_all_tasks,0.0,OPT minus Best fixed (train),quality,0.0,0.0,0.0
+secondary_all_tasks,0.0,OPT minus Best fixed (train),cost_per_1000_usd,0.0,0.0,0.0
+secondary_all_tasks,0.0,OPT minus Best fixed (train),reward,0.0,0.0,0.0
+secondary_all_tasks,0.0,OPT minus Always GPT-4,quality,0.0,0.0,0.0
+secondary_all_tasks,0.0,OPT minus Always GPT-4,cost_per_1000_usd,0.0,0.0,0.0
+secondary_all_tasks,0.0,OPT minus Always GPT-4,reward,0.0,0.0,0.0
+secondary_all_tasks,0.0,OPT minus Greedy tree,quality,0.0,0.0,0.0
+secondary_all_tasks,0.0,OPT minus Greedy tree,cost_per_1000_usd,0.0,0.0,0.0
+secondary_all_tasks,0.0,OPT minus Greedy tree,reward,0.0,0.0,0.0
+secondary_all_tasks,0.0,OPT minus Regress-and-compare,quality,-0.00019185966835685896,-0.0010144579964368918,0.000561874743045087
+secondary_all_tasks,0.0,OPT minus Regress-and-compare,cost_per_1000_usd,0.055084198985884604,0.04266192956009319,0.06913982664108538
+secondary_all_tasks,0.0,OPT minus Regress-and-compare,reward,-0.00019185966835685896,-0.0010144579964368918,0.000561874743045087
+secondary_all_tasks,0.0,OPT minus Label tree (CART),quality,0.23646018911881594,0.22620837330409757,0.24665016445114432
+secondary_all_tasks,0.0,OPT minus Label tree (CART),cost_per_1000_usd,3.15751697958065,3.128281922022749,3.1848586980951077
+secondary_all_tasks,0.0,OPT minus Label tree (CART),reward,0.23646018911881594,0.22620837330409757,0.24665016445114432
+secondary_all_tasks,0.025,OPT minus Best fixed (train),quality,-0.008976291626695903,-0.01151158010141154,-0.006372481841852816
+secondary_all_tasks,0.025,OPT minus Best fixed (train),cost_per_1000_usd,-1.7484077017952582,-1.7699804851308756,-1.7261245409072223
+secondary_all_tasks,0.025,OPT minus Best fixed (train),reward,0.004288080091974941,0.0018055247712077701,0.006879323051440108
+secondary_all_tasks,0.025,OPT minus Always GPT-4,quality,-0.008976291626695903,-0.01151158010141154,-0.006372481841852816
+secondary_all_tasks,0.025,OPT minus Always GPT-4,cost_per_1000_usd,-1.7484077017952582,-1.7699804851308756,-1.7261245409072223
+secondary_all_tasks,0.025,OPT minus Always GPT-4,reward,0.004288080091974941,0.0018055247712077701,0.006879323051440108
+secondary_all_tasks,0.025,OPT minus Greedy tree,quality,-0.008976291626695903,-0.01151158010141154,-0.006372481841852816
+secondary_all_tasks,0.025,OPT minus Greedy tree,cost_per_1000_usd,-1.7484077017952582,-1.7699804851308756,-1.7261245409072223
+secondary_all_tasks,0.025,OPT minus Greedy tree,reward,0.004288080091974941,0.0018055247712077701,0.006879323051440108
+secondary_all_tasks,0.025,OPT minus Regress-and-compare,quality,-0.006255995614636151,-0.008188296560230231,-0.0041794573112237925
+secondary_all_tasks,0.025,OPT minus Regress-and-compare,cost_per_1000_usd,-0.9822934904755378,-1.0240817178292447,-0.938528206112101
+secondary_all_tasks,0.025,OPT minus Regress-and-compare,reward,0.0011962170364060191,-0.0006960527297742188,0.0032440249197572086
+secondary_all_tasks,0.025,OPT minus Label tree (CART),quality,0.22748389749212006,0.21705461148417157,0.23755070576949433
+secondary_all_tasks,0.025,OPT minus Label tree (CART),cost_per_1000_usd,1.4091092777853915,1.3908905447444155,1.427943335617377
+secondary_all_tasks,0.025,OPT minus Label tree (CART),reward,0.216793628149574,0.20642463839164202,0.22686274414911822
+secondary_all_tasks,0.05,OPT minus Best fixed (train),quality,-0.008976291626695903,-0.01151158010141154,-0.006372481841852816
+secondary_all_tasks,0.05,OPT minus Best fixed (train),cost_per_1000_usd,-1.7484077017952582,-1.7699804851308756,-1.7261245409072223
+secondary_all_tasks,0.05,OPT minus Best fixed (train),reward,0.01755245181064578,0.01503401927929751,0.020183523266483053
+secondary_all_tasks,0.05,OPT minus Always GPT-4,quality,-0.008976291626695903,-0.01151158010141154,-0.006372481841852816
+secondary_all_tasks,0.05,OPT minus Always GPT-4,cost_per_1000_usd,-1.7484077017952582,-1.7699804851308756,-1.7261245409072223
+secondary_all_tasks,0.05,OPT minus Always GPT-4,reward,0.01755245181064578,0.01503401927929751,0.020183523266483053
+secondary_all_tasks,0.05,OPT minus Greedy tree,quality,0.0,0.0,0.0
+secondary_all_tasks,0.05,OPT minus Greedy tree,cost_per_1000_usd,0.0,0.0,0.0
+secondary_all_tasks,0.05,OPT minus Greedy tree,reward,0.0,0.0,0.0
+secondary_all_tasks,0.05,OPT minus Regress-and-compare,quality,0.0016171029190078115,0.00025352884747156367,0.002973996162806632
+secondary_all_tasks,0.05,OPT minus Regress-and-compare,cost_per_1000_usd,0.06941628066328628,0.05248112443469919,0.08618250308345894
+secondary_all_tasks,0.05,OPT minus Regress-and-compare,reward,0.0005638436030027675,-0.0007616676447383008,0.0019322804075174
+secondary_all_tasks,0.05,OPT minus Label tree (CART),quality,0.22748389749212006,0.21705461148417157,0.23755070576949433
+secondary_all_tasks,0.05,OPT minus Label tree (CART),cost_per_1000_usd,1.4091092777853915,1.3908905447444155,1.427943335617377
+secondary_all_tasks,0.05,OPT minus Label tree (CART),reward,0.20610335880702796,0.19577402463882163,0.21621589531481866
+secondary_all_tasks,0.1,OPT minus Best fixed (train),quality,-0.008976291626695903,-0.01151158010141154,-0.006372481841852816
+secondary_all_tasks,0.1,OPT minus Best fixed (train),cost_per_1000_usd,-1.7484077017952582,-1.7699804851308756,-1.7261245409072223
+secondary_all_tasks,0.1,OPT minus Best fixed (train),reward,0.044081195247987474,0.04149386408472223,0.04676334803169291
+secondary_all_tasks,0.1,OPT minus Always GPT-4,quality,-0.008976291626695903,-0.01151158010141154,-0.006372481841852816
+secondary_all_tasks,0.1,OPT minus Always GPT-4,cost_per_1000_usd,-1.7484077017952582,-1.7699804851308756,-1.7261245409072223
+secondary_all_tasks,0.1,OPT minus Always GPT-4,reward,0.044081195247987474,0.04149386408472223,0.04676334803169291
+secondary_all_tasks,0.1,OPT minus Greedy tree,quality,0.0,0.0,0.0
+secondary_all_tasks,0.1,OPT minus Greedy tree,cost_per_1000_usd,0.0,0.0,0.0
+secondary_all_tasks,0.1,OPT minus Greedy tree,reward,0.0,0.0,0.0
+secondary_all_tasks,0.1,OPT minus Regress-and-compare,quality,0.0031040153487734683,0.001500616691791147,0.004734822529806769
+secondary_all_tasks,0.1,OPT minus Regress-and-compare,cost_per_1000_usd,0.15445887350966153,0.1386021385500891,0.17281716253254764
+secondary_all_tasks,0.1,OPT minus Regress-and-compare,reward,-0.001583220726372189,-0.0032489981560026335,0.0001272229585750751
+secondary_all_tasks,0.1,OPT minus Label tree (CART),quality,0.22748389749212006,0.21705461148417157,0.23755070576949433
+secondary_all_tasks,0.1,OPT minus Label tree (CART),cost_per_1000_usd,1.4091092777853915,1.3908905447444155,1.427943335617377
+secondary_all_tasks,0.1,OPT minus Label tree (CART),reward,0.18472282012193586,0.17432109529861844,0.1949195350466467
+secondary_all_tasks,0.2,OPT minus Best fixed (train),quality,0.14471700698917364,0.1351205975058243,0.1541729477867617
+secondary_all_tasks,0.2,OPT minus Best fixed (train),cost_per_1000_usd,1.0698078662464026,1.0593898862546252,1.0804861004522408
+secondary_all_tasks,0.2,OPT minus Best fixed (train),reward,0.07978785257796937,0.07010003084876562,0.08934589152685204
+secondary_all_tasks,0.2,OPT minus Always GPT-4,quality,-0.020618062217349593,-0.02448968754282582,-0.016636802795669453
+secondary_all_tasks,0.2,OPT minus Always GPT-4,cost_per_1000_usd,-1.9799513498698096,-2.005944024941757,-1.9531578902288613
+secondary_all_tasks,0.2,OPT minus Always GPT-4,reward,0.09954983986906059,0.09537315975028517,0.1036869222090332
+secondary_all_tasks,0.2,OPT minus Greedy tree,quality,0.0,0.0,0.0
+secondary_all_tasks,0.2,OPT minus Greedy tree,cost_per_1000_usd,0.0,0.0,0.0
+secondary_all_tasks,0.2,OPT minus Greedy tree,reward,0.0,0.0,0.0
+secondary_all_tasks,0.2,OPT minus Regress-and-compare,quality,-0.005097985473482254,-0.008462724407290666,-0.001843051939153078
+secondary_all_tasks,0.2,OPT minus Regress-and-compare,cost_per_1000_usd,0.04179783472659997,0.022914148280115107,0.0593828004659449
+secondary_all_tasks,0.2,OPT minus Regress-and-compare,reward,-0.007634794325467577,-0.011063461686044438,-0.004174066458121153
+secondary_all_tasks,0.2,OPT minus Label tree (CART),quality,0.21584212690146637,0.20546748663834452,0.2258738180074003
+secondary_all_tasks,0.2,OPT minus Label tree (CART),cost_per_1000_usd,1.1775656297108401,1.1665289824585445,1.1887365807866248
+secondary_all_tasks,0.2,OPT minus Label tree (CART),reward,0.14437290049814142,0.13412160025865777,0.1543080313237309
+secondary_all_tasks,0.4,OPT minus Best fixed (train),quality,0.11264903384952721,0.10401534877346855,0.12155680416609566
+secondary_all_tasks,0.4,OPT minus Best fixed (train),cost_per_1000_usd,0.698227353707003,0.6854272303686447,0.7111963855008908
+secondary_all_tasks,0.4,OPT minus Best fixed (train),reward,0.027894914734596914,0.01961948287596884,0.03636327948742116
+secondary_all_tasks,0.4,OPT minus Always GPT-4,quality,-0.05268603535699602,-0.05871642455803755,-0.04668271207345485
+secondary_all_tasks,0.4,OPT minus Always GPT-4,cost_per_1000_usd,-2.351531862409209,-2.38318545292586,-2.3201725195285734
+secondary_all_tasks,0.4,OPT minus Always GPT-4,reward,0.23275395852330255,0.22615506042656272,0.23961218578322824
+secondary_all_tasks,0.4,OPT minus Greedy tree,quality,0.0,0.0,0.0
+secondary_all_tasks,0.4,OPT minus Greedy tree,cost_per_1000_usd,0.0,0.0,0.0
+secondary_all_tasks,0.4,OPT minus Greedy tree,reward,0.0,0.0,0.0
+secondary_all_tasks,0.4,OPT minus Regress-and-compare,quality,0.05567356447855283,0.04871865150061669,0.06279978073180759
+secondary_all_tasks,0.4,OPT minus Regress-and-compare,cost_per_1000_usd,0.40998763875565297,0.39754767575716055,0.4228965903796081
+secondary_all_tasks,0.4,OPT minus Regress-and-compare,reward,0.005907337208506649,-0.0009071669316210368,0.012817965827156743
+secondary_all_tasks,0.4,OPT minus Label tree (CART),quality,0.18377415376181994,0.17306358777579825,0.19485542003563106
+secondary_all_tasks,0.4,OPT minus Label tree (CART),cost_per_1000_usd,0.8059851171714403,0.7929506447855283,0.8188390023297245
+secondary_all_tasks,0.4,OPT minus Label tree (CART),reward,0.08593989066264829,0.07535862790822681,0.0969685390884733
+secondary_all_tasks,0.8,OPT minus Best fixed (train),quality,0.0,0.0,0.0
+secondary_all_tasks,0.8,OPT minus Best fixed (train),cost_per_1000_usd,0.0,0.0,0.0
+secondary_all_tasks,0.8,OPT minus Best fixed (train),reward,0.0,0.0,0.0
+secondary_all_tasks,0.8,OPT minus Always GPT-4,quality,-0.16533506920652324,-0.17575356310812665,-0.15476103193093052
+secondary_all_tasks,0.8,OPT minus Always GPT-4,cost_per_1000_usd,-3.0497592161162124,-3.0765513019048925,-3.0212403487734685
+secondary_all_tasks,0.8,OPT minus Always GPT-4,reward,0.5750531567839345,0.5632436487920542,0.5866189668698916
+secondary_all_tasks,0.8,OPT minus Greedy tree,quality,0.0,0.0,0.0
+secondary_all_tasks,0.8,OPT minus Greedy tree,cost_per_1000_usd,0.0,0.0,0.0
+secondary_all_tasks,0.8,OPT minus Greedy tree,reward,0.0,0.0,0.0
+secondary_all_tasks,0.8,OPT minus Regress-and-compare,quality,-0.011237494860901741,-0.015896943949568317,-0.006474407290667402
+secondary_all_tasks,0.8,OPT minus Regress-and-compare,cost_per_1000_usd,-0.027335124023571328,-0.029824260655063724,-0.024897690146635607
+secondary_all_tasks,0.8,OPT minus Regress-and-compare,reward,-0.004601363104633306,-0.00917083231996517,2.6955250790706597e-05
+secondary_all_tasks,0.8,OPT minus Label tree (CART),quality,0.07112511991229273,0.05936617788132109,0.08302761408798136
+secondary_all_tasks,0.8,OPT minus Label tree (CART),cost_per_1000_usd,0.10775776346443744,0.1064478073180759,0.10904686172399615
+secondary_all_tasks,0.8,OPT minus Label tree (CART),reward,0.04496483194381001,0.03312409492372509,0.056836134115291405
+secondary_all_tasks,0.0,OPT minus Random mixture,reward,0.0,0.0,0.0
+secondary_all_tasks,0.025,OPT minus Random mixture,reward,0.036870641542612916,0.03380719809125815,0.04003762777602694
+secondary_all_tasks,0.05,OPT minus Random mixture,reward,0.0448334804658882,0.04174135462812629,0.04803597915919129
+secondary_all_tasks,0.1,OPT minus Random mixture,reward,0.06075915831243876,0.05770644892923902,0.06395574626333851
+secondary_all_tasks,0.2,OPT minus Random mixture,reward,0.09362693097422485,0.08969130668862774,0.09773555736500021
+secondary_all_tasks,0.4,OPT minus Random mixture,reward,0.1428035163828321,0.13749401337086897,0.1480041815262142
+secondary_all_tasks,0.8,OPT minus Random mixture,reward,0.0,0.0,0.0

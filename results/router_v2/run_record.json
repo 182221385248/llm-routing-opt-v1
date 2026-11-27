@@ -1,0 +1,31 @@
+{
+  "lambdas": [
+    0.0,
+    0.025,
+    0.05,
+    0.1,
+    0.2,
+    0.4,
+    0.8
+  ],
+  "leaf_fracs": [
+    0.01,
+    0.025,
+    0.05,
+    0.1
+  ],
+  "seeds": [
+    "v1",
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "quality_tolerance_for_operating_point": 0.01,
+  "bootstrap": {
+    "reps": 2000,
+    "seed": 20261123,
+    "scheme": "paired, prompt-level, stratified by task"
+  },
+  "runtime_seconds": 58.777740212
+}

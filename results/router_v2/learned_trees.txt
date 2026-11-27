@@ -1,0 +1,506 @@
+## primary_binary | seed v1 | lambda 0.0 | min leaf 10.0% of train
+-> GPT-4 (train n=17,146)
+
+## primary_binary | seed v1 | lambda 0.025 | min leaf 10.0% of train
+-> GPT-4 (train n=17,146)
+
+## primary_binary | seed v1 | lambda 0.05 | min leaf 1.0% of train | OPERATING POINT
+if prompt_characters <= 1023:
+    -> GPT-4 (train n=12,864)
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=281)
+    else:
+        -> GPT-4 (train n=4,001)
+
+## primary_binary | seed v1 | lambda 0.1 | min leaf 1.0% of train
+if prompt_characters <= 1023:
+    -> GPT-4 (train n=12,864)
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=281)
+    else:
+        -> GPT-4 (train n=4,001)
+
+## primary_binary | seed v1 | lambda 0.2 | min leaf 5.0% of train
+if digit_proportion <= 0:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=1,364)
+    else:
+        -> GPT-4 (train n=10,400)
+else:
+    if prompt_characters <= 1023:
+        -> GPT-4 (train n=3,573)
+    else:
+        -> GPT-3.5 (train n=1,809)
+
+## primary_binary | seed v1 | lambda 0.4 | min leaf 10.0% of train
+-> GPT-3.5 (train n=17,146)
+
+## primary_binary | seed v1 | lambda 0.8 | min leaf 10.0% of train
+if prompt_characters <= 513:
+    -> GPT-3.5 (train n=8,593)
+else:
+    if digit_proportion <= 0.003194:
+        -> GPT-3.5 (train n=5,954)
+    else:
+        -> Mixtral (train n=2,599)
+
+## primary_binary | seed 1 | lambda 0.0 | min leaf 10.0% of train
+-> GPT-4 (train n=17,146)
+
+## primary_binary | seed 1 | lambda 0.025 | min leaf 1.0% of train | OPERATING POINT
+if prompt_characters <= 1025:
+    -> GPT-4 (train n=12,867)
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=279)
+    else:
+        -> GPT-4 (train n=4,000)
+
+## primary_binary | seed 1 | lambda 0.05 | min leaf 1.0% of train
+if prompt_characters <= 1025:
+    -> GPT-4 (train n=12,867)
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=279)
+    else:
+        -> GPT-4 (train n=4,000)
+
+## primary_binary | seed 1 | lambda 0.1 | min leaf 1.0% of train
+if prompt_characters <= 1025:
+    -> GPT-4 (train n=12,867)
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=279)
+    else:
+        -> GPT-4 (train n=4,000)
+
+## primary_binary | seed 1 | lambda 0.2 | min leaf 5.0% of train
+if digit_proportion <= 0:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=1,355)
+    else:
+        -> GPT-4 (train n=10,390)
+else:
+    if prompt_characters <= 1025:
+        -> GPT-4 (train n=3,590)
+    else:
+        -> GPT-3.5 (train n=1,811)
+
+## primary_binary | seed 1 | lambda 0.4 | min leaf 10.0% of train
+-> GPT-3.5 (train n=17,146)
+
+## primary_binary | seed 1 | lambda 0.8 | min leaf 5.0% of train
+if prompt_characters <= 1025:
+    -> GPT-3.5 (train n=12,867)
+else:
+    if digit_proportion <= 0.003243:
+        -> GPT-3.5 (train n=3,204)
+    else:
+        -> Mixtral (train n=1,075)
+
+## primary_binary | seed 2 | lambda 0.0 | min leaf 10.0% of train
+-> GPT-4 (train n=17,146)
+
+## primary_binary | seed 2 | lambda 0.025 | min leaf 1.0% of train | OPERATING POINT
+if prompt_characters <= 1023:
+    -> GPT-4 (train n=12,864)
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=282)
+    else:
+        -> GPT-4 (train n=4,000)
+
+## primary_binary | seed 2 | lambda 0.05 | min leaf 1.0% of train
+if prompt_characters <= 1023:
+    -> GPT-4 (train n=12,864)
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=282)
+    else:
+        -> GPT-4 (train n=4,000)
+
+## primary_binary | seed 2 | lambda 0.1 | min leaf 1.0% of train
+if prompt_characters <= 1023:
+    -> GPT-4 (train n=12,864)
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=282)
+    else:
+        -> GPT-4 (train n=4,000)
+
+## primary_binary | seed 2 | lambda 0.2 | min leaf 10.0% of train
+if multiple_choice_indicator <= 0.5:
+    -> GPT-3.5 (train n=1,822)
+else:
+    if prompt_characters <= 1023:
+        -> GPT-4 (train n=11,324)
+    else:
+        -> GPT-3.5 (train n=4,000)
+
+## primary_binary | seed 2 | lambda 0.4 | min leaf 10.0% of train
+-> GPT-3.5 (train n=17,146)
+
+## primary_binary | seed 2 | lambda 0.8 | min leaf 10.0% of train
+if prompt_characters <= 513:
+    -> GPT-3.5 (train n=8,617)
+else:
+    if digit_proportion <= 0.003356:
+        -> GPT-3.5 (train n=5,946)
+    else:
+        -> Mixtral (train n=2,583)
+
+## primary_binary | seed 3 | lambda 0.0 | min leaf 10.0% of train
+-> GPT-4 (train n=17,146)
+
+## primary_binary | seed 3 | lambda 0.025 | min leaf 1.0% of train | OPERATING POINT
+if prompt_characters <= 1028:
+    -> GPT-4 (train n=12,863)
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=290)
+    else:
+        -> GPT-4 (train n=3,993)
+
+## primary_binary | seed 3 | lambda 0.05 | min leaf 1.0% of train
+if prompt_characters <= 1028:
+    -> GPT-4 (train n=12,863)
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=290)
+    else:
+        -> GPT-4 (train n=3,993)
+
+## primary_binary | seed 3 | lambda 0.1 | min leaf 1.0% of train
+if prompt_characters <= 1028:
+    -> GPT-4 (train n=12,863)
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=290)
+    else:
+        -> GPT-4 (train n=3,993)
+
+## primary_binary | seed 3 | lambda 0.2 | min leaf 10.0% of train
+if multiple_choice_indicator <= 0.5:
+    -> GPT-3.5 (train n=1,822)
+else:
+    if prompt_characters <= 1028:
+        -> GPT-4 (train n=11,331)
+    else:
+        -> GPT-3.5 (train n=3,993)
+
+## primary_binary | seed 3 | lambda 0.4 | min leaf 10.0% of train
+-> GPT-3.5 (train n=17,146)
+
+## primary_binary | seed 3 | lambda 0.8 | min leaf 5.0% of train
+if prompt_characters <= 1028:
+    -> GPT-3.5 (train n=12,863)
+else:
+    if digit_proportion <= 0.003367:
+        -> GPT-3.5 (train n=3,225)
+    else:
+        -> Mixtral (train n=1,058)
+
+## primary_binary | seed 4 | lambda 0.0 | min leaf 10.0% of train
+-> GPT-4 (train n=17,146)
+
+## primary_binary | seed 4 | lambda 0.025 | min leaf 1.0% of train | OPERATING POINT
+if prompt_characters <= 1028:
+    -> GPT-4 (train n=12,870)
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=281)
+    else:
+        -> GPT-4 (train n=3,995)
+
+## primary_binary | seed 4 | lambda 0.05 | min leaf 1.0% of train
+if prompt_characters <= 1028:
+    -> GPT-4 (train n=12,870)
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=281)
+    else:
+        -> GPT-4 (train n=3,995)
+
+## primary_binary | seed 4 | lambda 0.1 | min leaf 1.0% of train
+if prompt_characters <= 1028:
+    -> GPT-4 (train n=12,870)
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=281)
+    else:
+        -> GPT-4 (train n=3,995)
+
+## primary_binary | seed 4 | lambda 0.2 | min leaf 5.0% of train
+if digit_proportion <= 0:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=1,367)
+    else:
+        -> GPT-4 (train n=10,373)
+else:
+    if prompt_characters <= 1028:
+        -> GPT-4 (train n=3,608)
+    else:
+        -> GPT-3.5 (train n=1,798)
+
+## primary_binary | seed 4 | lambda 0.4 | min leaf 10.0% of train
+-> GPT-3.5 (train n=17,146)
+
+## primary_binary | seed 4 | lambda 0.8 | min leaf 10.0% of train
+-> GPT-3.5 (train n=17,146)
+
+## secondary_all_tasks | seed v1 | lambda 0.0 | min leaf 10.0% of train | OPERATING POINT
+-> GPT-4 (train n=21,887)
+
+## secondary_all_tasks | seed v1 | lambda 0.025 | min leaf 10.0% of train
+if prompt_characters <= 714:
+    -> GPT-4 (train n=10,950)
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=5,017)
+    else:
+        -> GPT-4 (train n=5,920)
+
+## secondary_all_tasks | seed v1 | lambda 0.05 | min leaf 10.0% of train
+if prompt_characters <= 714:
+    -> GPT-4 (train n=10,950)
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=5,017)
+    else:
+        -> GPT-4 (train n=5,920)
+
+## secondary_all_tasks | seed v1 | lambda 0.1 | min leaf 10.0% of train
+if prompt_characters <= 714:
+    -> GPT-4 (train n=10,950)
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=5,017)
+    else:
+        -> GPT-4 (train n=5,920)
+
+## secondary_all_tasks | seed v1 | lambda 0.2 | min leaf 10.0% of train
+if multiple_choice_indicator <= 0.5:
+    -> GPT-3.5 (train n=6,565)
+else:
+    -> GPT-4 (train n=15,322)
+
+## secondary_all_tasks | seed v1 | lambda 0.4 | min leaf 10.0% of train
+if prompt_characters <= 1108:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=3,988)
+    else:
+        -> GPT-4 (train n=12,444)
+else:
+    -> GPT-3.5 (train n=5,455)
+
+## secondary_all_tasks | seed v1 | lambda 0.8 | min leaf 10.0% of train
+-> GPT-3.5 (train n=21,887)
+
+## secondary_all_tasks | seed 1 | lambda 0.0 | min leaf 10.0% of train | OPERATING POINT
+-> GPT-4 (train n=21,887)
+
+## secondary_all_tasks | seed 1 | lambda 0.025 | min leaf 10.0% of train
+if prompt_characters <= 709:
+    -> GPT-4 (train n=10,944)
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=5,018)
+    else:
+        -> GPT-4 (train n=5,925)
+
+## secondary_all_tasks | seed 1 | lambda 0.05 | min leaf 10.0% of train
+if prompt_characters <= 709:
+    -> GPT-4 (train n=10,944)
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=5,018)
+    else:
+        -> GPT-4 (train n=5,925)
+
+## secondary_all_tasks | seed 1 | lambda 0.1 | min leaf 10.0% of train
+if prompt_characters <= 709:
+    -> GPT-4 (train n=10,944)
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=5,018)
+    else:
+        -> GPT-4 (train n=5,925)
+
+## secondary_all_tasks | seed 1 | lambda 0.2 | min leaf 10.0% of train
+if multiple_choice_indicator <= 0.5:
+    -> GPT-3.5 (train n=6,562)
+else:
+    -> GPT-4 (train n=15,325)
+
+## secondary_all_tasks | seed 1 | lambda 0.4 | min leaf 10.0% of train
+if prompt_characters <= 1108:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=4,009)
+    else:
+        -> GPT-4 (train n=12,423)
+else:
+    -> GPT-3.5 (train n=5,455)
+
+## secondary_all_tasks | seed 1 | lambda 0.8 | min leaf 10.0% of train
+if prompt_characters <= 1108:
+    -> GPT-3.5 (train n=16,432)
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> Mixtral (train n=2,553)
+    else:
+        -> GPT-3.5 (train n=2,902)
+
+## secondary_all_tasks | seed 2 | lambda 0.0 | min leaf 10.0% of train | OPERATING POINT
+-> GPT-4 (train n=21,887)
+
+## secondary_all_tasks | seed 2 | lambda 0.025 | min leaf 10.0% of train
+if prompt_characters <= 714:
+    -> GPT-4 (train n=10,950)
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=5,017)
+    else:
+        -> GPT-4 (train n=5,920)
+
+## secondary_all_tasks | seed 2 | lambda 0.05 | min leaf 10.0% of train
+if prompt_characters <= 714:
+    -> GPT-4 (train n=10,950)
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=5,017)
+    else:
+        -> GPT-4 (train n=5,920)
+
+## secondary_all_tasks | seed 2 | lambda 0.1 | min leaf 10.0% of train
+if prompt_characters <= 714:
+    -> GPT-4 (train n=10,950)
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=5,017)
+    else:
+        -> GPT-4 (train n=5,920)
+
+## secondary_all_tasks | seed 2 | lambda 0.2 | min leaf 10.0% of train
+if multiple_choice_indicator <= 0.5:
+    -> GPT-3.5 (train n=6,563)
+else:
+    -> GPT-4 (train n=15,324)
+
+## secondary_all_tasks | seed 2 | lambda 0.4 | min leaf 10.0% of train
+if prompt_characters <= 1108:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=4,022)
+    else:
+        -> GPT-4 (train n=12,394)
+else:
+    -> GPT-3.5 (train n=5,471)
+
+## secondary_all_tasks | seed 2 | lambda 0.8 | min leaf 10.0% of train
+if prompt_characters <= 1108:
+    -> GPT-3.5 (train n=16,416)
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> Mixtral (train n=2,541)
+    else:
+        -> GPT-3.5 (train n=2,930)
+
+## secondary_all_tasks | seed 3 | lambda 0.0 | min leaf 10.0% of train | OPERATING POINT
+-> GPT-4 (train n=21,887)
+
+## secondary_all_tasks | seed 3 | lambda 0.025 | min leaf 10.0% of train
+if prompt_characters <= 709:
+    -> GPT-4 (train n=10,946)
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=5,020)
+    else:
+        -> GPT-4 (train n=5,921)
+
+## secondary_all_tasks | seed 3 | lambda 0.05 | min leaf 10.0% of train
+if prompt_characters <= 709:
+    -> GPT-4 (train n=10,946)
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=5,020)
+    else:
+        -> GPT-4 (train n=5,921)
+
+## secondary_all_tasks | seed 3 | lambda 0.1 | min leaf 10.0% of train
+if prompt_characters <= 709:
+    -> GPT-4 (train n=10,946)
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=5,020)
+    else:
+        -> GPT-4 (train n=5,921)
+
+## secondary_all_tasks | seed 3 | lambda 0.2 | min leaf 10.0% of train
+if multiple_choice_indicator <= 0.5:
+    -> GPT-3.5 (train n=6,563)
+else:
+    -> GPT-4 (train n=15,324)
+
+## secondary_all_tasks | seed 3 | lambda 0.4 | min leaf 10.0% of train
+if prompt_characters <= 1107:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=4,040)
+    else:
+        -> GPT-4 (train n=12,376)
+else:
+    -> GPT-3.5 (train n=5,471)
+
+## secondary_all_tasks | seed 3 | lambda 0.8 | min leaf 10.0% of train
+-> GPT-3.5 (train n=21,887)
+
+## secondary_all_tasks | seed 4 | lambda 0.0 | min leaf 10.0% of train | OPERATING POINT
+-> GPT-4 (train n=21,887)
+
+## secondary_all_tasks | seed 4 | lambda 0.025 | min leaf 10.0% of train
+if prompt_characters <= 721:
+    -> GPT-4 (train n=10,946)
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=5,017)
+    else:
+        -> GPT-4 (train n=5,924)
+
+## secondary_all_tasks | seed 4 | lambda 0.05 | min leaf 10.0% of train
+if prompt_characters <= 721:
+    -> GPT-4 (train n=10,946)
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=5,017)
+    else:
+        -> GPT-4 (train n=5,924)
+
+## secondary_all_tasks | seed 4 | lambda 0.1 | min leaf 10.0% of train
+if prompt_characters <= 721:
+    -> GPT-4 (train n=10,946)
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=5,017)
+    else:
+        -> GPT-4 (train n=5,924)
+
+## secondary_all_tasks | seed 4 | lambda 0.2 | min leaf 10.0% of train
+if prompt_characters <= 721:
+    -> GPT-4 (train n=10,946)
+else:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=5,017)
+    else:
+        -> GPT-4 (train n=5,924)
+
+## secondary_all_tasks | seed 4 | lambda 0.4 | min leaf 10.0% of train
+if prompt_characters <= 1108:
+    if multiple_choice_indicator <= 0.5:
+        -> GPT-3.5 (train n=4,074)
+    else:
+        -> GPT-4 (train n=12,344)
+else:
+    -> GPT-3.5 (train n=5,469)
+
+## secondary_all_tasks | seed 4 | lambda 0.8 | min leaf 10.0% of train
+-> GPT-3.5 (train n=21,887)

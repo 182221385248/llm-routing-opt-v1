@@ -1,0 +1,234 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.7in,headheight=14pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath}
+\usepackage{graphicx,booktabs,tabularx,array,amsmath,enumitem,xcolor,titlesec,caption,fancyhdr}
+\usepackage[hidelinks]{hyperref}
+\definecolor{accent}{HTML}{8A1538}
+\titleformat{\section}{\large\bfseries\color{accent}}{\thesection}{.65em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{.6em}{}
+\titlespacing*{\section}{0pt}{10pt}{6pt}
+\titlespacing*{\subsection}{0pt}{8pt}{4pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}
+\setlist[itemize]{leftmargin=15pt,itemsep=3pt,topsep=3pt}
+\captionsetup{font=small,labelfont=bf,skip=5pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Cost-Aware LLM Routing}\fancyhead[R]{\small MIT 15.095}\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newcommand{\tighttable}{\small\renewcommand{\arraystretch}{1.16}}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\LARGE\bfseries Cost-Aware LLM Routing}\par\vspace{4pt}
+{\large Learning Interpretable Model-Selection Rules with Optimal Policy Trees}\par\vspace{6pt}
+Whitney Wang \qquad Zheming Zhang\\
+{\small MIT 15.095: Machine Learning under a Modern Optimization Lens}
+\end{center}
+\vspace{-4pt}
+\textbf{Abstract.} We evaluate shallow Optimal Policy Trees (OPT) for cost-aware LLM routing using RouterBench's recorded outcomes on 28,578 prompts from 80 binary-score tasks. The main analysis uses complete evaluations, five candidate models selected from an 11-model panel, and either prompt surface features or pretrained embeddings. A four-leaf surface-feature tree improves cost-adjusted reward over the training-selected best fixed model by 0.030 at $\lambda=0.1$ and 0.044 at $\lambda=0.2$, averaged over five splits. A separate validation-selected operating point reduces historical cost by 19.03--22.38\% with accuracy losses of 0.00017--0.00315 on four splits; the fifth loses 0.01330 while saving 37.31\%. Embeddings offer limited incremental value, and expanding the action set is a major source of improvement. Supplementary masking experiments show that imputation can preserve routing performance when training evaluations are incomplete, conditional on a fixed leaf-size setting. Transfer to unseen benchmark families remains weak. All findings concern historical offline evaluations, not measured production savings.
+
+\section{Problem and Motivation}
+LLMs differ in response quality and inference cost. Always selecting a strong model can waste resources; always selecting a cheap model can sacrifice accuracy. We ask whether an interpretable rule, using only information available before generation, can select an LLM for each prompt and improve this trade-off. This is a \emph{prescriptive} task: the output is an action, not merely a predicted label. Optimal Policy Trees~\cite{opt} directly optimize the reward of those actions.
+
+Our contribution is an offline comparison of shallow policy trees, prediction-based routers, and classifier/cascade baselines. We examine the roles of candidate models, features, threshold search, and training objective, then test incomplete evaluations and distribution shift. The principal method connects to Lecture 11 policy learning; the supplementary study connects to optimization-based imputation~\cite{impute}.
+
+\section{Data and Experimental Scope}
+\textbf{Source and population.} RouterBench~\cite{routerbench,data} provides zero-shot scores and historical costs for 11 LLMs on 36,497 prompts from 86 tasks. No LLM is trained, fine-tuned, or called in this project; lightweight routers are trained on released outcomes. Unicode NFKC and whitespace normalization remove 16 duplicate prompts, leaving 36,481. The released raw table has 401,467 observed score cells and no missing scores. The primary analysis excludes 7,903 prompts in six fractional-score tasks and retains \textbf{28,578 prompts from 80 tasks with binary correctness scores}.
+
+The retained benchmark families are MMLU (14,037 prompts), HellaSwag (10,042), ARC (1,470), Other, mostly Chinese-language tasks (1,337), Winogrande (1,267), and MBPP (425). MMLU and HellaSwag account for approximately 84\% of prompts, so aggregate metrics are strongly influenced by them. Exact deduplication does not eliminate semantic or template overlap.
+
+\textbf{Why the population matters.} The preliminary three-model V1 pipeline used all 86 tasks and reported 53.1\% cost savings at $\lambda=0.1$, with a 0.009 drop in mean score. Subsequent analysis attributed 93.4\% of those savings to GSM8K; equal task weighting reduced savings to 10.7\%. These are valid results for that setting, not evidence of universal routing ability. V1 and V2 remain archived; the results below are V3 unless explicitly stated otherwise.
+
+\newpage
+\section{Methods}
+\subsection{Actions, features, and splits}
+The main action set contains models not dominated in \emph{training-set mean} accuracy and cost: Mistral-7B, WizardLM-13B, Mixtral-8x7B, Yi-34B, and GPT-4. This set is identical across the five splits. All 11 models are available for a supplementary action-set check. Average Pareto dominance does not imply dominance on every prompt, so filtering is a modeling restriction rather than a guarantee that excluded models are never useful.
+
+Four surface features describe each prompt: character count, digit proportion, code-format indicator, and multiple-choice-format indicator. The latter detects options A--D on separate lines. We also use 384-dimensional all-MiniLM-L6-v2 embeddings, truncated at 256 input tokens. PCA is fitted on training prompts only; the tree receives five components and regress-and-compare receives 32. This frozen-representation approach is inspired by the feature-extraction pipeline of HAIM~\cite{haim,sbert}; this study is text-only, not multimodal.
+
+Single-stage routers do not observe model responses, realized scores or costs, or task identity at decision time. The sequential cascade is different: after a paid model call, it may inspect response length and agreement with the previous answer. Task identity is used for stratification and subgroup analysis, not as a router feature.
+
+Each task is split 60/20/20, giving 17,146 training, 5,716 validation, and 5,716 test prompts. Five splits are reported, including the original V1 split. Training fits the models; validation selects tunable settings and the operating point. The first test split was previously inspected, and re-splitting the same corpus does not create independent new data; the five runs assess resampling stability, not pristine external validation.
+
+\subsection{Reward and cost units}
+For prompt $i$ and action $m$, let $s_{im}\in\{0,1\}$ denote recorded correctness, $c_{im}$ its historical cost in \emph{USD per prompt}, and $h_i$ the assigned router overhead for a specified feature representation. With $c_{\mathrm{ref}}$ equal to the mean GPT-4 training cost in the same units, the training reward is
+\begin{equation}
+r_{im}(\lambda)=s_{im}-\lambda\frac{c_{im}+h_i}{c_{\mathrm{ref}}},\qquad
+\lambda\in\{0,0.025,0.05,0.1,0.2,0.4,0.8\}.
+\end{equation}
+Within a feature configuration, $h_i$ is model-independent. For evaluation, let $s_i^\pi$ be the selected answer's correctness and $k_i^\pi$ the \emph{total} charged cost, including router overhead and all calls in a cascade. We report
+\begin{equation}
+S(\pi)=\frac1n\sum_i s_i^\pi,\quad
+\bar C(\pi)=\frac1n\sum_i k_i^\pi,\quad
+V_\lambda(\pi)=S(\pi)-\lambda\frac{\bar C(\pi)}{c_{\mathrm{ref}}}.
+\end{equation}
+Tables display $C_{1000}(\pi)=1000\bar C(\pi)$. Thus, using a displayed cost in the reward formula requires dividing it by 1,000. Recorded outcomes for every action are available in the main experiment, so no off-policy propensity correction or counterfactual outcome estimator is needed.
+
+\subsection{Optimal Policy Tree search}
+For each minimum leaf size $b$, the optimizer solves
+\begin{equation}
+\hat\pi_{\lambda,b}\in\arg\max_{\pi\in\Pi_{2,G,b}}
+\sum_{i\in I_{\mathrm{train}}}r_{i,\pi(x_i)}(\lambda).
+\end{equation}
+Here $\Pi_{2,G,b}$ is an axis-aligned tree class of depth at most two. Root candidates use every training percentile, or all distinct splits for features with at most 200 distinct values. Second-level candidates include all distinct thresholds; prefix sums evaluate rewards efficiently. Each leaf selects the model with the largest summed reward. Validation chooses $b$ from 1\%, 2.5\%, 5\%, and 10\% of training size; shallower trees are allowed.
+
+\textbf{Optimality is restricted to this specified finite class}, within numerical tolerance. It is not a claim about all trees or all root thresholds. IAI's \texttt{OptimalTreePolicyMaximizer} was not run. The custom solver has brute-force unit checks; refining the root grid to half-percentiles preserved training reward in the recorded $\lambda=0.1,0.2$ checks.
+
+\newpage
+\subsection{Comparators and cost accounting}
+\textbf{Fixed models and random mixture.} We evaluate fixed-model policies and select the best fixed comparator by training reward. A prompt-independent mixture uses OPT's validation selection proportions and analytical expected outcomes. Matching model proportions does not match a cost budget, because per-prompt costs vary.
+
+\textbf{Greedy tree and label tree.} Greedy selects locally improving splits under depth and leaf constraints. Its implementation scans all root thresholds, while global search uses the specified root grid, so their root candidate sets are not strictly identical. A depth-two CART label tree predicts the per-prompt highest-reward model rather than optimizing reward sums; the model ordering resolves ties toward cheaper models.
+
+\textbf{Regress-and-compare.} Per-model gradient-boosted regressions (depth 3, 200 iterations) predict correctness score and cost from surface features and 32 embedding components. The router selects the model with the highest predicted reward.
+
+\textbf{RouteLLM-style classifier.} Inspired by RouteLLM~\cite{routellm}, a logistic regression on embeddings and transformed surface features predicts whether Yi-34B is at least as accurate as GPT-4. Validation selects the threshold for routing to Yi-34B rather than GPT-4. This is a two-model adaptation, not a reproduction of the original preference-trained system.
+
+\textbf{FrugalGPT-style cascade.} Inspired by FrugalGPT~\cite{frugalgpt}, a two- or three-model chain calls models in increasing cost order. A gradient-boosted scorer uses prompt features and embedding components, response length, and agreement with the previously called answer. Validation selects the chain and acceptance thresholds. Every call is charged. The scorer does not read response text. A perfect-verifier cascade on the same selected chain and a recorded-outcome oracle are nondeployable bounds, not operational baselines.
+
+\textbf{Cost assumptions.} Model costs use RouterBench's historical values. Surface rules are assigned zero overhead, not a measured zero cost. Embedding use is charged at an assumed \$0.10 per million input tokens (characters divided by four); trees incur this only when the learned rule uses an embedding component. Intermediate cascade scoring is charged at the same rate on prompt-plus-response tokens. Doubling the classifier's assumed rate to \$0.20 per million changes its $\lambda=0.1$ reward from 0.73207 to 0.73117 (a decrease of 0.00090), with predictions held fixed. These token-based proxies omit some implementation overhead and are neither measured compute expenditure nor current API prices.
+
+\subsection{Evaluation and operating-point selection}
+The main tables and curve use the original split unless stated otherwise. We report accuracy, cost, reward, and paired reward differences. Confidence intervals are percentile intervals from 2,000 within-task paired bootstrap resamples, conditional on fitted policies and task counts. They do not include retraining uncertainty or a multiple-comparison correction. Five-split means and standard deviations describe sensitivity to re-splitting the same corpus.
+
+For the embedding-enabled OPT, the operating-point rule chooses the policy with the lowest \emph{validation cost} among the tested $\lambda$ values whose validation accuracy is no more than 0.01 below GPT-4. It does not choose the smallest numerical $\lambda$, and satisfying a validation tolerance does not guarantee the same tolerance on test data. All five test outcomes are reported.
+
+\subsection{Supplementary imputation protocol}
+The main results use complete observed scores and \textbf{do not require imputation}. Separately, we randomly hide training score cells at nominal rates of 25\%, 50\%, or 75\%, retaining at least one observed score per prompt. We complete the five-action training matrix using column means, an \texttt{opt.knn}-style alternating nearest-neighbor/update procedure with $K=10$~\cite{impute}, or iterative rank-four SVD. The latter two use 16 training-fitted embedding components as side information. Unobserved costs are estimated with per-model linear regressions on prompt length.
+
+Each completed matrix trains a new OPT, evaluated against \emph{observed} test outcomes. All imputation comparisons fix minimum leaf size at 2.5\% and use their own fully observed reference. They are not directly comparable to the validation-tuned main OPT. The action set and reference normalization are retained from the complete-data setup; this is a conditional masking study, not a full simulation of discovering models with missing evaluations.
+
+\newpage
+\section{Results on Complete Evaluations}
+\subsection{Quality--cost trade-off}
+Table~\ref{tab:main} compares policies on the same 5,716 test prompts. At $\lambda=0.1$, surface-feature OPT achieves reward 0.751 versus 0.718 for GPT-4, with lower accuracy (0.796 versus 0.819) and lower cost (\$0.83 versus \$1.87 per 1,000 prompts). This is a quality--cost trade-off, not cost savings at unchanged accuracy. The surface tree has the largest point-estimate reward among the deployable policies listed at this setting; this alone does not establish statistical superiority over every alternative.
+
+\begin{center}
+\captionof{table}{Original-split test results at $\lambda=0.1$. Cost is historical USD per 1,000 prompts plus the assigned overhead proxy. Main actions are the five frontier models.}\label{tab:main}
+{\tighttable\begin{tabular}{lrrr}\toprule
+Policy & Accuracy & Cost & Reward\\\midrule
+OPT, surface features & 0.796 & 0.83 & 0.751 \\
+OPT, features + embeddings & 0.799 & 0.96 & 0.747 \\
+OPT, quartile thresholds & 0.804 & 1.13 & 0.743 \\
+Greedy, features + embeddings & 0.798 & 0.95 & 0.747 \\
+Regress-and-compare & 0.798 & 0.94 & 0.748 \\
+RouteLLM-style classifier & 0.813 & 1.51 & 0.732 \\
+FrugalGPT-style cascade & 0.813 & 1.44 & 0.736 \\
+Always GPT-4 & 0.819 & 1.87 & 0.718 \\
+Always Yi-34B & 0.677 & 0.13 & 0.670 \\
+Random mixture & 0.771 & 1.35 & 0.698 \\
+Label tree & 0.411 & 0.09 & 0.406 \\
+Cascade with perfect verifier (bound) & 0.899 & 0.74 & 0.860 \\
+Oracle (bound) & 0.924 & 0.24 & 0.911 \\
+\bottomrule\end{tabular}}
+\end{center}
+Across five splits, surface OPT's mean reward gain over the training-selected best fixed model is 0.030 at $\lambda=0.1$ and 0.044 at $\lambda=0.2$. For embedding-enabled OPT, the gains are $0.028\pm0.003$ and $0.041\pm0.006$ (mean $\pm$ split standard deviation). The original-split oracle gain is approximately 0.193 at $\lambda=0.1$, indicating substantial remaining headroom.
+
+\begin{center}
+\includegraphics[width=.70\linewidth]{images/original_frontier.pdf}
+\captionof{figure}{Recorded accuracy versus charged cost over the tested $\lambda$ grid. The perfect-verifier cascade is a nondeployable bound. Operating points are selected on validation data, not from this test curve.}
+\end{center}
+
+
+
+\newpage
+\subsection{Interpretable decisions and paired comparisons}
+\textbf{Learned policy.} Figure~\ref{fig:tree} shows surface-feature OPT at $\lambda=0.1$, distinct from the validation-selected operating-point tree. It sends 62\% of HellaSwag prompts to Yi-34B and 93\% of MBPP prompts to Mixtral. HellaSwag accuracy is 0.823 versus GPT-4's 0.844 at about 30\% of its cost; MBPP accuracy falls from 0.671 to 0.529. The readable rule makes subgroup losses visible rather than hiding them behind aggregate savings.
+\begin{center}
+\includegraphics[width=.82\linewidth]{images/original_tree.pdf}
+\captionof{figure}{Surface-feature OPT at $\lambda=0.1$, with four leaves and five available actions. The left branch answers yes to the question at each node.}\label{fig:tree}
+\end{center}
+
+\textbf{Operating point.} Validation selects $\lambda=0.05$ for embedding-enabled OPT on all five splits. In run order (original split, then seeds 1--4), test cost savings are 19.82\%, 22.38\%, 22.26\%, 37.31\%, and 19.03\%; accuracy losses are 0.00157, 0.00105, 0.00017, 0.01330, and 0.00315. Four runs have small losses, but the fourth exceeds the 0.01 validation tolerance on test. The earlier three-model operating point saved approximately 5.4--5.6\%.
+
+\begin{center}
+\includegraphics[width=\linewidth]{images/original_reward_diff.pdf}
+\captionof{figure}{Embedding-enabled OPT reward minus each comparator on the original split. Bars show differences; whiskers show conditional 95\% paired bootstrap intervals. Positive values favor OPT; an interval crossing zero does not establish a difference.}\label{fig:diff}
+\end{center}
+For the tested $\lambda=0.1$, $0.2$, and $0.4$, intervals versus the implemented RouteLLM-style and FrugalGPT-style baselines exclude zero in OPT's favor. Intervals versus regress-and-compare contain zero at $\lambda=0.05$, $0.1$, $0.2$, and $0.4$: this is inconclusive evidence, not proof of equivalence. At low cost weights, the ordering can reverse: the cascade's five-split mean reward exceeds embedding-enabled OPT by 0.009, 0.008, and 0.004 at $\lambda=0$, 0.025, and 0.05.
+
+\newpage
+\subsection{Sources of the improvement}
+\textbf{Candidate models.} Holding quartile search fixed, enlarging the action set raises original-split reward from 0.724 to 0.743 at $\lambda=0.1$, and from 0.646 to 0.691 at $\lambda=0.2$. Yi-34B provides an intermediate accuracy--cost option absent from the original three-model setup. In the supplementary fixed-2.5\%-leaf check, expanding from five frontier models to all 11 adds about 0.003 test reward at both $\lambda=0.1$ and $0.2$ (reported before embedding overhead).
+
+\textbf{Search and representation.} Richer threshold search further improves surface OPT by approximately 0.009 and 0.016 at those two $\lambda$ values. Global and greedy search have similar rewards in the reported comparisons, which do not establish a broad global-search advantage. Embeddings help at $\lambda=0.05$ but do not consistently improve on surface features at $\lambda=0.1$--0.4.
+
+\textbf{Training objective.} The label tree sends 76\% of prompts to Mistral-7B and has reward about 0.34 below OPT at $\lambda=0.1$. Classification error weights mistakes differently from their lost reward. The result supports reward-aware training over this particular unweighted label-tree baseline; it does not rule out other cost-sensitive classifiers.
+
+\section{Missing Evaluations and Transfer}
+\subsection{Imputation as a supplementary stress test}
+Unlike the main complete-data experiment, this study hides training evaluations, imputes them, fits OPT, and evaluates against observed test outcomes. All comparisons fix minimum leaf size at 2.5\%, giving fully observed reference rewards of 0.745 and 0.706 at $\lambda=0.1$ and 0.2. \textbf{Robustness to other leaf-size settings was not evaluated.} The action set and normalization are also retained from the complete-data setup.
+\begin{center}
+\includegraphics[width=\linewidth]{images/original_imputation.pdf}
+\captionof{figure}{Test reward after training on imputed evaluations, at nominal masking rates of 25\%, 50\%, and 75\%. Dashed horizontal lines are the fully observed references for this fixed-leaf experiment, not the validation-tuned main OPT.}\label{fig:imputation}
+\end{center}
+Only 4,071, 497, and 20 training rows remain complete at the three masking rates. At 75\% masking, SVD-trained OPT has reward 0.744 at $\lambda=0.1$, close to the fully observed 0.745. At $\lambda=0.2$, column means perform best at 50\% and 75\% masking, with rewards 0.699 and 0.700. The \texttt{opt.knn} variant gives the lowest hidden-cell MAE at all three rates (0.295, 0.318, and 0.353), but not the highest routing reward. Reconstructing individual scores and selecting useful actions are different objectives.
+
+Complete cases give rewards 0.744 and 0.702 at 25\% masking. At 50\% and 75\%, the code skips that baseline because fewer than four minimum-sized leaves remain; this does \emph{not} rule out every shallower complete-case policy. Results are conditional on the recorded random masks and per-row retention safeguard; repeated-mask variability was not measured.
+
+\newpage
+\subsection{Transfer to unseen benchmark families}
+Each family is withheld from training and validation and becomes the evaluation set. Figure~\ref{fig:transfer} retains the original $\lambda=0.1$ comparison. Table~\ref{tab:transfer_lambda} adds $\lambda=0.05$ and verifies the existing $0.2$ results using the same protocol. Reference costs and fixed models are fit-specific; compare methods within each family and $\lambda$.
+\begin{center}
+\begin{minipage}[t]{.62\linewidth}
+\vspace{0pt}
+\includegraphics[width=\linewidth]{images/original_transfer.pdf}
+\captionof{figure}{Leave-one-family-out reward at $\lambda=0.1$. Each group evaluates policies fitted without that family; sample counts appear under the family names.}\label{fig:transfer}
+\end{minipage}\hfill
+\begin{minipage}[t]{.36\linewidth}
+\vspace{0pt}
+\centering
+{\scriptsize\renewcommand{\arraystretch}{1.18}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrr}\toprule
+Family & $0.05$ & $0.1$ & $0.2$\\\midrule
+ARC & -0.0002 & +0.0001 & +0.0114 \\
+HellaSwag & -0.0771 & -0.1740 & -0.0933 \\
+MBPP & -0.0019 & +0.0973 & -0.2046 \\
+MMLU & -0.0007 & -0.0033 & +0.0465 \\
+Other & +0.0020 & +0.0602 & -0.0085 \\
+Winogrande & -0.2537 & -0.2406 & -0.0761 \\
+\bottomrule\end{tabular}}
+\captionof{table}{Embedding-enabled OPT reward minus training-selected best fixed reward, by $\lambda$. Positive values favor OPT.}\label{tab:transfer_lambda}
+\end{minipage}
+\end{center}
+Embedding-enabled OPT loses reward on HellaSwag and Winogrande at all three tested weights. MBPP changes from nearly zero difference at $0.05$ to a gain at $0.1$ and a loss at $0.2$. Surface OPT behaves differently: it matches best fixed on HellaSwag and Winogrande at $0.05$ and exceeds it on Winogrande by 0.1057 at $0.2$. Transfer therefore depends on the cost weight, family, and representation, rather than failing uniformly.
+
+These sensitivity differences are point estimates without new confidence intervals. Held-out-family outcomes must not be used to select $\lambda$ and then presented as independent validation. The rerun reproduces the $0.2$ OPT and fixed-model results within $10^{-6}$; regress-and-compare differs from its historical results for an unresolved reason, so no new sensitivity claim relies on that comparator. Follow-up outputs are retained in \path{output/experiments/lofo_lambda_sensitivity/}.
+
+\section{Discussion and Limitations}
+A shallow OPT provides an inspectable trade-off on this benchmark, not universal savings. Imputation is a separate conditional finding; it does not improve the complete-data main experiment. Key limits are:
+\begin{itemize}
+\item \textbf{Historical offline data.} One recorded outcome per model and prompt omits generation randomness. Historical prices, possible contamination, and template overlap limit generalization. No production savings were measured.
+\item \textbf{Adaptive data reuse.} The original test split was inspected in V1. Four additional splits reuse the same corpus and can overlap original test examples. They assess resampling stability, not independent external generalization. Large task families dominate prompt-weighted metrics.
+\item \textbf{Restricted optimization and baselines.} Exactness applies only to the specified tree class and numerical tolerance; IAI was not run. Greedy uses a different root candidate set. The classifier has two actions and the cascade has a restricted scorer. Findings concern these implementations, not the original RouteLLM or FrugalGPT systems as a whole.
+\item \textbf{Cost proxies.} Embedding and scorer charges are assumed token-based rates; surface-rule overhead is set to zero. Latency, batching, caching, and complete router compute expenditure are not measured. The higher-rate sensitivity changes the classifier's charge, not its predictions.
+\item \textbf{Conditional uncertainty.} Bootstrap intervals condition on fixed policies and task counts and are unadjusted for multiple comparisons. Imputation retains complete-data action selection, uses random masking with a safeguard, and fixes leaf size; selective evaluations or later-added models may behave differently.
+\end{itemize}
+
+\newpage
+\section{Conclusion}
+On the binary-score RouterBench population, surface-feature OPT improves mean reward over the training-selected best fixed model by 0.030 at $\lambda=0.1$ and 0.044 at $\lambda=0.2$ across five splits. A separate validation-selected embedding-enabled policy saves 19.03--22.38\% on four splits with accuracy losses up to 0.00315, while the remaining split has a larger 0.01330 loss. These are different policy settings and should not be conflated.
+
+Embedding-enabled OPT has positive original-split paired reward differences against the implemented classifier and cascade at the tested $\lambda=0.1$, $0.2$, and $0.4$ settings. Its comparison with regress-and-compare is inconclusive within the reported intervals. Candidate-model selection contributes substantially; embeddings add limited value beyond surface features, and global search does not consistently outperform greedy search.
+
+Imputation can preserve routing reward under the studied incomplete-evaluation conditions, but lower imputation error does not guarantee a better policy. Transfer depends on $\lambda$, task family, and representation: embedding-enabled OPT loses to best fixed on HellaSwag and Winogrande at $\lambda=0.05,0.1,0.2$, whereas surface OPT behaves differently. These point estimates do not establish failure on every unseen family or at every cost weight. External evaluation, realistic missingness, and measured router overhead are priorities for future work.
+
+\section*{Reproducibility and Contributions}
+The project retains V1, V2, and V3 code and results. Main metrics, operating points, paired bootstrap comparisons, imputation results, and transfer results are stored under \texttt{results/router\_v3/}. Table entries use the saved CSVs, rounded only for display. Figures visualize the same recorded results; their captions specify the relevant settings and limitations.
+
+The implementation is in \texttt{router\_v3/}; figure generation is in \texttt{router\_v3/figures.py}. The export script \path{data/routerbench/export_v3.py} verifies the source checksum. The supplied export includes scores and costs for 11 models, prompt features and embeddings, and response-length and answer-hash information. The project contains 18 unit tests. With the declared dependencies installed, tests run via \texttt{python -m unittest discover -s tests -v}; \texttt{python -m router\_v3.run} regenerates the experiments and figures. Preserve existing results before a reproduction run.
+
+\textbf{Contributions.} Whitney Wang and Zheming Zhang contributed equally to problem formulation, data preparation, implementation, analysis, and report writing.
+
+\begingroup\small
+\begin{thebibliography}{8}\setlength{\itemsep}{5pt}
+\bibitem{routerbench} Q. J. Hu et al. \emph{RouterBench: A Benchmark for Multi-LLM Routing System}. arXiv:2403.12031, 2024. \url{https://arxiv.org/abs/2403.12031}.
+\bibitem{data} Martian. \emph{RouterBench dataset}, zero-shot release. \url{https://huggingface.co/datasets/withmartian/routerbench}.
+\bibitem{opt} M. Amram, J. Dunn, and Y. D. Zhuo. Optimal policy trees. \emph{Machine Learning}, 111:2741--2768, 2022.
+\bibitem{routellm} I. Ong et al. \emph{RouteLLM: Learning to Route LLMs with Preference Data}. arXiv:2406.18665, 2024. \url{https://arxiv.org/abs/2406.18665}.
+\bibitem{frugalgpt} L. Chen, M. Zaharia, and J. Zou. \emph{FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance}. arXiv:2305.05176, 2023. \url{https://arxiv.org/abs/2305.05176}.
+\bibitem{impute} D. Bertsimas, C. Pawlowski, and Y. D. Zhuo. From predictive methods to missing data imputation: an optimization approach. \emph{Journal of Machine Learning Research}, 18(196):1--39, 2018.
+\bibitem{haim} L. R. Soenksen et al. Integrated multimodal artificial intelligence framework for healthcare applications. \emph{npj Digital Medicine}, 5:149, 2022.
+\bibitem{sbert} N. Reimers and I. Gurevych. Sentence-BERT: Sentence embeddings using Siamese BERT-networks. \emph{Proceedings of EMNLP-IJCNLP}, 2019.
+\end{thebibliography}
+\endgroup
+\end{document}

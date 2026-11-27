@@ -1,0 +1,15 @@
+lambda,router,router_cost_per_1000_usd,reward
+0.0,embedding classifier ($0.10/M tokens),0.016767329,0.81962911126662
+0.0,small-LLM router ($0.20/M tokens),0.033534657,0.81962911126662
+0.025,embedding classifier ($0.10/M tokens),0.016767329,0.7930151087956944
+0.025,small-LLM router ($0.20/M tokens),0.033534657,0.7927898150138909
+0.05,embedding classifier ($0.10/M tokens),0.016767329,0.7726992168915987
+0.05,small-LLM router ($0.20/M tokens),0.033534657,0.7722486293279921
+0.1,embedding classifier ($0.10/M tokens),0.016767329,0.7320674330834074
+0.1,small-LLM router ($0.20/M tokens),0.033534657,0.731166257956194
+0.2,embedding classifier ($0.10/M tokens),0.016767329,0.6728296041698509
+0.2,small-LLM router ($0.20/M tokens),0.033534657,0.6710272539154242
+0.4,embedding classifier ($0.10/M tokens),0.016767329,0.6462997489223702
+0.4,small-LLM router ($0.20/M tokens),0.033534657,0.6426950484135167
+0.8,embedding classifier ($0.10/M tokens),0.016767329,0.6054056559972946
+0.8,small-LLM router ($0.20/M tokens),0.033534657,0.5981962549795876
