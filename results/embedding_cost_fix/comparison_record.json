@@ -1,0 +1,23 @@
+{
+  "status": "complete",
+  "runtime_seconds": 294.79367089271545,
+  "python": "3.12.1",
+  "numpy": "2.4.6",
+  "pandas": "3.0.3",
+  "sklearn": "1.8.0",
+  "scipy": "1.17.1",
+  "main_rows_per_version": 595,
+  "source_before_sha256": "37d6c3e9d42eca174291b9e4d1cc021a9ff05d9f96aa87f600a428f1ebb2b0a2",
+  "source_after_sha256": "66af65a3bc7f24a17deaf12ba6a2415e1cb8403d3423629b8a9604a53fc5d66c",
+  "max_abs_metric_changes": {
+    "quality": 0.0008747577667236328,
+    "cost_per_1000_usd": 0.015290999149355389,
+    "reward": 0.005677292195479633
+  },
+  "changed_routing_rows": 1,
+  "historical_max_abs_errors": {
+    "quality": 0.02466762065887451,
+    "cost_per_1000_usd": 0.10039256473058111,
+    "reward": 0.035451516259911164
+  }
+}

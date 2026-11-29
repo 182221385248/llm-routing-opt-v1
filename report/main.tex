@@ -83,7 +83,7 @@ Here $\Pi_{2,G,b}$ is an axis-aligned tree class of depth at most two. Root cand
 
 \textbf{RouteLLM-style classifier.} Inspired by RouteLLM~\cite{routellm}, a logistic regression on embeddings and transformed surface features predicts whether Yi-34B is at least as accurate as GPT-4. Validation selects the threshold for routing to Yi-34B rather than GPT-4. This is a two-model adaptation, not a reproduction of the original preference-trained system.
 
-\textbf{FrugalGPT-style cascade.} Inspired by FrugalGPT~\cite{frugalgpt}, a two- or three-model chain calls models in increasing cost order. A gradient-boosted scorer uses prompt features and embedding components, response length, and agreement with the previously called answer. Validation selects the chain and acceptance thresholds. Every call is charged. The scorer does not read response text. A perfect-verifier cascade on the same selected chain and a recorded-outcome oracle are nondeployable bounds, not operational baselines.
+\textbf{FrugalGPT-style cascade.} Inspired by FrugalGPT~\cite{frugalgpt}, a two- or three-model chain calls models in increasing cost order. A gradient-boosted scorer uses prompt features and embedding components, response length, and agreement with the previously called answer. Validation selects the chain and acceptance thresholds. Every call is charged. The scorer does not read response text. The perfect-verifier cascade is a nondeployable idealized reference, not a cost-adjusted reward bound. The recorded-outcome oracle bounds single-model routing reward.
 
 \textbf{Cost assumptions.} Model costs use RouterBench's historical values. Surface rules are assigned zero overhead, not a measured zero cost. Embedding use is charged at an assumed \$0.10 per million input tokens (characters divided by four); trees incur this only when the learned rule uses an embedding component. Intermediate cascade scoring is charged at the same rate on prompt-plus-response tokens. Doubling the classifier's assumed rate to \$0.20 per million changes its $\lambda=0.1$ reward from 0.73207 to 0.73117 (a decrease of 0.00090), with predictions held fixed. These token-based proxies omit some implementation overhead and are neither measured compute expenditure nor current API prices.
 
@@ -117,7 +117,7 @@ Always GPT-4 & 0.819 & 1.87 & 0.718 \\
 Always Yi-34B & 0.677 & 0.13 & 0.670 \\
 Random mixture & 0.771 & 1.35 & 0.698 \\
 Label tree & 0.411 & 0.09 & 0.406 \\
-Cascade with perfect verifier (bound) & 0.899 & 0.74 & 0.860 \\
+Cascade with perfect verifier (idealized reference) & 0.899 & 0.74 & 0.860 \\
 Oracle (bound) & 0.924 & 0.24 & 0.911 \\
 \bottomrule\end{tabular}}
 \end{center}
@@ -125,7 +125,7 @@ Across five splits, surface OPT's mean reward gain over the training-selected be
 
 \begin{center}
 \includegraphics[width=.70\linewidth]{images/original_frontier.pdf}
-\captionof{figure}{Recorded accuracy versus charged cost over the tested $\lambda$ grid. The perfect-verifier cascade is a nondeployable bound. Operating points are selected on validation data, not from this test curve.}
+\captionof{figure}{Recorded accuracy versus charged cost over the tested $\lambda$ grid. The perfect-verifier cascade is a nondeployable idealized reference, not a cost-adjusted reward upper bound. Operating points are selected on validation data, not from this test curve.}
 \end{center}
 
 
@@ -215,7 +215,7 @@ Imputation can preserve routing reward under the studied incomplete-evaluation c
 \section*{Reproducibility and Contributions}
 The project retains V1, V2, and V3 code and results. Main metrics, operating points, paired bootstrap comparisons, imputation results, and transfer results are stored under \texttt{results/router\_v3/}. Table entries use the saved CSVs, rounded only for display. Figures visualize the same recorded results; their captions specify the relevant settings and limitations.
 
-The implementation is in \texttt{router\_v3/}; figure generation is in \texttt{router\_v3/figures.py}. The export script \path{data/routerbench/export_v3.py} verifies the source checksum. The supplied export includes scores and costs for 11 models, prompt features and embeddings, and response-length and answer-hash information. The project contains 18 unit tests. With the declared dependencies installed, tests run via \texttt{python -m unittest discover -s tests -v}; \texttt{python -m router\_v3.run} regenerates the experiments and figures. Preserve existing results before a reproduction run.
+The implementation is in \texttt{router\_v3/}; figure generation is in \texttt{router\_v3/figures.py}. The export script \path{data/routerbench/export_v3.py} verifies the source checksum. The supplied export includes scores and costs for 11 models, prompt features and embeddings, and response-length and answer-hash information. The project contains 21 unit tests. With the declared dependencies installed, tests run via \texttt{python -m unittest discover -s tests -v}; \texttt{python -m router\_v3.run} regenerates the experiments and figures. Preserve existing results before a reproduction run.
 
 \textbf{Contributions.} Whitney Wang and Zheming Zhang contributed equally to problem formulation, data preparation, implementation, analysis, and report writing.
 

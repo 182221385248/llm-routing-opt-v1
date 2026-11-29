@@ -74,7 +74,7 @@ The four surface features are character count, digit proportion, code-format ind
 
 The learned tree may ignore embeddings even when they are available. Evaluation charges tree embedding cost only if a split uses an embedding component. The assigned embedding rate is $0.10 per million estimated input tokens, with characters divided by four. Surface-rule overhead is assigned zero. These are proxies, not measured production costs.
 
-RouteLLM-style is an adapted two-model logistic classifier, not the original preference-trained system. FrugalGPT-style is a restricted cascade using prompt features, response length and answer agreement, not response text. The label CART minimizes label error rather than summed lost reward. The perfect-verifier cascade and oracle are nondeployable bounds.
+RouteLLM-style is an adapted two-model logistic classifier, not the original preference-trained system. FrugalGPT-style is a restricted cascade using prompt features, response length and answer agreement, not response text. The label CART minimizes label error rather than summed lost reward. The perfect-verifier cascade is a nondeployable idealized reference, not a cost-adjusted reward upper bound. The recorded-outcome oracle bounds single-model routing reward over the specified action set.
 
 ## 6. Which experiments use which lambdas?
 

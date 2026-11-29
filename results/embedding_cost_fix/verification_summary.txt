@@ -1,0 +1,21 @@
+EMBEDDING-COST SELECTION FIX: VERIFIED COMPARISON
+
+Change: OPT and greedy-tree leaf-size selection now charge validation embedding overhead only when a candidate tree actually uses an embedding component. OPT operating-point selection uses the actual policy overhead, matching test accounting. Training candidate generation and unrelated methods are unchanged. This fixes candidate selection accounting; it does not redesign training search to jointly optimize feature-acquisition cost.
+
+Scope: Updated Desktop router_v3/run.py and added tests/test_embedding_cost_selection.py. Original source backed up in run_before.py. Historical result files and report files were not changed.
+
+Tests: 21 unit tests passed, including three new tests covering conditional overhead and operating-point cost.
+
+Controlled main rerun: 5 splits x 7 lambdas x 17 methods = 595 metric rows per version. Old and fixed code used the same environment, prepared split objects and fitted prediction baselines. All 35 embedding-enabled OPT settings are unchanged in validation/test routing choices and test accuracy, cost and reward. All five operating points remain lambda=0.05, with identical test metrics. Original-split paired bootstrap intervals are unchanged.
+
+One greedy-tree result changes: fifth split (seed=4), lambda=0.8.
+Accuracy: 0.679496169 -> 0.678621411
+Cost per 1,000 prompts: 0.143773889 -> 0.128482890
+Reward: 0.617890576 -> 0.623567868 (difference +0.005677292)
+384 test actions change. All 5,716 prompts' charged overhead changes, as the selected tree's embedding usage changes. This is the same conditional-cost fix applied to greedy tree selection, not a separate algorithm change.
+
+Transfer rerun: 6 held-out families x 3 lambdas (0.05, 0.1, 0.2) x 6 methods = 108 metric rows per version. No test action, overhead, accuracy, cost or reward changes.
+
+Historical reproducibility: Historical CSVs differ from the current-environment old-code rerun for some methods, including regression, cascade, and small differences in embedding-enabled trees. These discrepancies predate this patch and must not be attributed to it. See historical_reproduction.csv for each row. The causal fix comparison is the paired old/fixed run in the same environment, not a comparison against historical CSVs. The five operating-point results match the historical report. No other review findings were fixed.
+
+Artifacts: main_metric_differences.csv; routing_changes.csv; paired_operating_points.csv; before_paired_bootstrap.csv; after_paired_bootstrap.csv; transfer_metric_differences.csv; transfer_routing_changes.csv; historical_reproduction.csv; comparison_record.json; transfer_comparison_record.json; embedding_cost_fix.patch.

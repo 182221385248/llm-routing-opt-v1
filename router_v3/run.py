@@ -52,12 +52,18 @@ def uses_embedding(tree):
     return tree['feature'] >= 4 or uses_embedding(tree['left']) or uses_embedding(tree['right'])
 
 
-def choose_leaf(trees, F_va, R_va):
-    """Best validation reward over leaf sizes; ties -> larger leaves."""
+def choose_leaf(trees, F_va, R_va, embedding_penalty=None):
+    """Best validation reward; charge embedding overhead only for trees using it.
+
+    R_va excludes embedding cost when embedding_penalty is supplied.
+    Ties favor larger minimum leaves.
+    """
     best = None
     for ml in sorted(trees, reverse=True):
         a = predict(trees[ml], F_va)
         v = R_va[np.arange(len(a)), a].mean()
+        if embedding_penalty is not None and uses_embedding(trees[ml]):
+            v -= np.asarray(embedding_penalty).mean()
         if best is None or v > best[0] + 1e-12:
             best = (v, ml, trees[ml])
     return best
@@ -112,7 +118,7 @@ def route_all(S, lam):
     t0 = time.perf_counter()
     trees = fit(S.prept, Rtr_e, ml_grid)
     info['opt_seconds'] = time.perf_counter() - t0
-    v, ml, opt = choose_leaf(trees, va['Ft'], Rva_e)
+    v, ml, opt = choose_leaf(trees, va['Ft'], Rva, embedding_penalty=lam * va['emb_cost'] / ref)
     info.update(opt_tree=opt, opt_leaf=ml, opt_val_reward=v)
     e = uses_embedding(opt)
     info['opt_uses_embedding'] = e
@@ -125,7 +131,7 @@ def route_all(S, lam):
     pol['OPT (prompt features only)'] = (predict(opt4, va['F4']), predict(opt4, te['F4']), zero_va, zero_te)
 
     gtrees = fit(S.prept, Rtr_e, ml_grid, greedy=True)
-    _, _, gr = choose_leaf(gtrees, va['Ft'], Rva_e)
+    _, _, gr = choose_leaf(gtrees, va['Ft'], Rva, embedding_penalty=lam * va['emb_cost'] / ref)
     e = uses_embedding(gr)
     pol['Greedy tree (features + embeddings)'] = (predict(gr, va['Ft']), predict(gr, te['Ft']), va['emb_cost'] * e, te['emb_cost'] * e)
 
@@ -179,7 +185,7 @@ def cascade_eval(S, lam):
     _, chain, taus = best
     pt = S.cas.probs(te['Ft'], te['response_length'][:, S.A], te['answer_hash'][:, S.A], chain)
     qq, cc, final = Cascade.run(chain, pt, taus, te['qa'], te['ca'], te['response_length'][:, S.A], te['prompt_tokens'])
-    # Oracle-verifier cascade on the same chain: an upper bound for any scorer.
+    # Perfect-verifier cascade on the same chain: an idealized reference, not a reward upper bound.
     perfect = [(te['qa'][:, m] == 1).astype(float) for m in chain[:-1]]
     qo, co, fo = Cascade.run(chain, perfect, [0.5] * (len(chain) - 1), te['qa'], te['ca'], te['response_length'][:, S.A], te['prompt_tokens'])
     return dict(chain=[S.names[m] for m in chain], taus=[float(t) for t in taus], q=qq, c=cc, final=final,
@@ -216,7 +222,8 @@ def run_main(d):
                 rows.append(row)
             det[str(seed)]['lam'][lam] = dict(info=info, cascade={k: cas[k] for k in ['chain', 'taus']}, outs=outs,
                                                val_q=_val_quality(S, pol['OPT (features + embeddings)'][0]),
-                                               val_c=_val_cost(S, pol['OPT (features + embeddings)'][0]))
+                                               val_c=_val_cost(S, pol['OPT (features + embeddings)'][0],
+                                                               pol['OPT (features + embeddings)'][2]))
         print('seed', seed, 'done', flush=True)
     return pd.DataFrame(rows), det
 
@@ -225,8 +232,9 @@ def _val_quality(S, a):
     return S.va['qa'][np.arange(len(a)), a].mean()
 
 
-def _val_cost(S, a):
-    return (S.va['ca'][np.arange(len(a)), a] + S.va['emb_cost']).mean()
+def _val_cost(S, a, router_cost):
+    """Validation cost under the same policy-specific accounting as test evaluation."""
+    return (S.va['ca'][np.arange(len(a)), a] + router_cost).mean()
 
 
 def bootstrap(det, comps):

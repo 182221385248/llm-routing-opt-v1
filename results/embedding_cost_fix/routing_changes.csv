@@ -1,0 +1,456 @@
+seed,lambda,method,changed_validation_actions,changed_test_actions,changed_test_overhead
+v1,0.0,OPT (features + embeddings),0,0,0
+v1,0.0,OPT (prompt features only),0,0,0
+v1,0.0,Greedy tree (features + embeddings),0,0,0
+v1,0.0,OPT (V2 class: quartile thresholds),0,0,0
+v1,0.0,Best fixed model (train),0,0,0
+v1,0.0,Always Mistral-7B,0,0,0
+v1,0.0,Always WizardLM-13B,0,0,0
+v1,0.0,Always Mixtral-8x7B,0,0,0
+v1,0.0,Always Yi-34B,0,0,0
+v1,0.0,Always GPT-4,0,0,0
+v1,0.0,Regress-and-compare (HAIM-style),0,0,0
+v1,0.0,Label tree (CART),0,0,0
+v1,0.0,RouteLLM-style classifier,0,0,0
+v1,0.025,OPT (features + embeddings),0,0,0
+v1,0.025,OPT (prompt features only),0,0,0
+v1,0.025,Greedy tree (features + embeddings),0,0,0
+v1,0.025,OPT (V2 class: quartile thresholds),0,0,0
+v1,0.025,Best fixed model (train),0,0,0
+v1,0.025,Always Mistral-7B,0,0,0
+v1,0.025,Always WizardLM-13B,0,0,0
+v1,0.025,Always Mixtral-8x7B,0,0,0
+v1,0.025,Always Yi-34B,0,0,0
+v1,0.025,Always GPT-4,0,0,0
+v1,0.025,Regress-and-compare (HAIM-style),0,0,0
+v1,0.025,Label tree (CART),0,0,0
+v1,0.025,RouteLLM-style classifier,0,0,0
+v1,0.05,OPT (features + embeddings),0,0,0
+v1,0.05,OPT (prompt features only),0,0,0
+v1,0.05,Greedy tree (features + embeddings),0,0,0
+v1,0.05,OPT (V2 class: quartile thresholds),0,0,0
+v1,0.05,Best fixed model (train),0,0,0
+v1,0.05,Always Mistral-7B,0,0,0
+v1,0.05,Always WizardLM-13B,0,0,0
+v1,0.05,Always Mixtral-8x7B,0,0,0
+v1,0.05,Always Yi-34B,0,0,0
+v1,0.05,Always GPT-4,0,0,0
+v1,0.05,Regress-and-compare (HAIM-style),0,0,0
+v1,0.05,Label tree (CART),0,0,0
+v1,0.05,RouteLLM-style classifier,0,0,0
+v1,0.1,OPT (features + embeddings),0,0,0
+v1,0.1,OPT (prompt features only),0,0,0
+v1,0.1,Greedy tree (features + embeddings),0,0,0
+v1,0.1,OPT (V2 class: quartile thresholds),0,0,0
+v1,0.1,Best fixed model (train),0,0,0
+v1,0.1,Always Mistral-7B,0,0,0
+v1,0.1,Always WizardLM-13B,0,0,0
+v1,0.1,Always Mixtral-8x7B,0,0,0
+v1,0.1,Always Yi-34B,0,0,0
+v1,0.1,Always GPT-4,0,0,0
+v1,0.1,Regress-and-compare (HAIM-style),0,0,0
+v1,0.1,Label tree (CART),0,0,0
+v1,0.1,RouteLLM-style classifier,0,0,0
+v1,0.2,OPT (features + embeddings),0,0,0
+v1,0.2,OPT (prompt features only),0,0,0
+v1,0.2,Greedy tree (features + embeddings),0,0,0
+v1,0.2,OPT (V2 class: quartile thresholds),0,0,0
+v1,0.2,Best fixed model (train),0,0,0
+v1,0.2,Always Mistral-7B,0,0,0
+v1,0.2,Always WizardLM-13B,0,0,0
+v1,0.2,Always Mixtral-8x7B,0,0,0
+v1,0.2,Always Yi-34B,0,0,0
+v1,0.2,Always GPT-4,0,0,0
+v1,0.2,Regress-and-compare (HAIM-style),0,0,0
+v1,0.2,Label tree (CART),0,0,0
+v1,0.2,RouteLLM-style classifier,0,0,0
+v1,0.4,OPT (features + embeddings),0,0,0
+v1,0.4,OPT (prompt features only),0,0,0
+v1,0.4,Greedy tree (features + embeddings),0,0,0
+v1,0.4,OPT (V2 class: quartile thresholds),0,0,0
+v1,0.4,Best fixed model (train),0,0,0
+v1,0.4,Always Mistral-7B,0,0,0
+v1,0.4,Always WizardLM-13B,0,0,0
+v1,0.4,Always Mixtral-8x7B,0,0,0
+v1,0.4,Always Yi-34B,0,0,0
+v1,0.4,Always GPT-4,0,0,0
+v1,0.4,Regress-and-compare (HAIM-style),0,0,0
+v1,0.4,Label tree (CART),0,0,0
+v1,0.4,RouteLLM-style classifier,0,0,0
+v1,0.8,OPT (features + embeddings),0,0,0
+v1,0.8,OPT (prompt features only),0,0,0
+v1,0.8,Greedy tree (features + embeddings),0,0,0
+v1,0.8,OPT (V2 class: quartile thresholds),0,0,0
+v1,0.8,Best fixed model (train),0,0,0
+v1,0.8,Always Mistral-7B,0,0,0
+v1,0.8,Always WizardLM-13B,0,0,0
+v1,0.8,Always Mixtral-8x7B,0,0,0
+v1,0.8,Always Yi-34B,0,0,0
+v1,0.8,Always GPT-4,0,0,0
+v1,0.8,Regress-and-compare (HAIM-style),0,0,0
+v1,0.8,Label tree (CART),0,0,0
+v1,0.8,RouteLLM-style classifier,0,0,0
+1,0.0,OPT (features + embeddings),0,0,0
+1,0.0,OPT (prompt features only),0,0,0
+1,0.0,Greedy tree (features + embeddings),0,0,0
+1,0.0,OPT (V2 class: quartile thresholds),0,0,0
+1,0.0,Best fixed model (train),0,0,0
+1,0.0,Always Mistral-7B,0,0,0
+1,0.0,Always WizardLM-13B,0,0,0
+1,0.0,Always Mixtral-8x7B,0,0,0
+1,0.0,Always Yi-34B,0,0,0
+1,0.0,Always GPT-4,0,0,0
+1,0.0,Regress-and-compare (HAIM-style),0,0,0
+1,0.0,Label tree (CART),0,0,0
+1,0.0,RouteLLM-style classifier,0,0,0
+1,0.025,OPT (features + embeddings),0,0,0
+1,0.025,OPT (prompt features only),0,0,0
+1,0.025,Greedy tree (features + embeddings),0,0,0
+1,0.025,OPT (V2 class: quartile thresholds),0,0,0
+1,0.025,Best fixed model (train),0,0,0
+1,0.025,Always Mistral-7B,0,0,0
+1,0.025,Always WizardLM-13B,0,0,0
+1,0.025,Always Mixtral-8x7B,0,0,0
+1,0.025,Always Yi-34B,0,0,0
+1,0.025,Always GPT-4,0,0,0
+1,0.025,Regress-and-compare (HAIM-style),0,0,0
+1,0.025,Label tree (CART),0,0,0
+1,0.025,RouteLLM-style classifier,0,0,0
+1,0.05,OPT (features + embeddings),0,0,0
+1,0.05,OPT (prompt features only),0,0,0
+1,0.05,Greedy tree (features + embeddings),0,0,0
+1,0.05,OPT (V2 class: quartile thresholds),0,0,0
+1,0.05,Best fixed model (train),0,0,0
+1,0.05,Always Mistral-7B,0,0,0
+1,0.05,Always WizardLM-13B,0,0,0
+1,0.05,Always Mixtral-8x7B,0,0,0
+1,0.05,Always Yi-34B,0,0,0
+1,0.05,Always GPT-4,0,0,0
+1,0.05,Regress-and-compare (HAIM-style),0,0,0
+1,0.05,Label tree (CART),0,0,0
+1,0.05,RouteLLM-style classifier,0,0,0
+1,0.1,OPT (features + embeddings),0,0,0
+1,0.1,OPT (prompt features only),0,0,0
+1,0.1,Greedy tree (features + embeddings),0,0,0
+1,0.1,OPT (V2 class: quartile thresholds),0,0,0
+1,0.1,Best fixed model (train),0,0,0
+1,0.1,Always Mistral-7B,0,0,0
+1,0.1,Always WizardLM-13B,0,0,0
+1,0.1,Always Mixtral-8x7B,0,0,0
+1,0.1,Always Yi-34B,0,0,0
+1,0.1,Always GPT-4,0,0,0
+1,0.1,Regress-and-compare (HAIM-style),0,0,0
+1,0.1,Label tree (CART),0,0,0
+1,0.1,RouteLLM-style classifier,0,0,0
+1,0.2,OPT (features + embeddings),0,0,0
+1,0.2,OPT (prompt features only),0,0,0
+1,0.2,Greedy tree (features + embeddings),0,0,0
+1,0.2,OPT (V2 class: quartile thresholds),0,0,0
+1,0.2,Best fixed model (train),0,0,0
+1,0.2,Always Mistral-7B,0,0,0
+1,0.2,Always WizardLM-13B,0,0,0
+1,0.2,Always Mixtral-8x7B,0,0,0
+1,0.2,Always Yi-34B,0,0,0
+1,0.2,Always GPT-4,0,0,0
+1,0.2,Regress-and-compare (HAIM-style),0,0,0
+1,0.2,Label tree (CART),0,0,0
+1,0.2,RouteLLM-style classifier,0,0,0
+1,0.4,OPT (features + embeddings),0,0,0
+1,0.4,OPT (prompt features only),0,0,0
+1,0.4,Greedy tree (features + embeddings),0,0,0
+1,0.4,OPT (V2 class: quartile thresholds),0,0,0
+1,0.4,Best fixed model (train),0,0,0
+1,0.4,Always Mistral-7B,0,0,0
+1,0.4,Always WizardLM-13B,0,0,0
+1,0.4,Always Mixtral-8x7B,0,0,0
+1,0.4,Always Yi-34B,0,0,0
+1,0.4,Always GPT-4,0,0,0
+1,0.4,Regress-and-compare (HAIM-style),0,0,0
+1,0.4,Label tree (CART),0,0,0
+1,0.4,RouteLLM-style classifier,0,0,0
+1,0.8,OPT (features + embeddings),0,0,0
+1,0.8,OPT (prompt features only),0,0,0
+1,0.8,Greedy tree (features + embeddings),0,0,0
+1,0.8,OPT (V2 class: quartile thresholds),0,0,0
+1,0.8,Best fixed model (train),0,0,0
+1,0.8,Always Mistral-7B,0,0,0
+1,0.8,Always WizardLM-13B,0,0,0
+1,0.8,Always Mixtral-8x7B,0,0,0
+1,0.8,Always Yi-34B,0,0,0
+1,0.8,Always GPT-4,0,0,0
+1,0.8,Regress-and-compare (HAIM-style),0,0,0
+1,0.8,Label tree (CART),0,0,0
+1,0.8,RouteLLM-style classifier,0,0,0
+2,0.0,OPT (features + embeddings),0,0,0
+2,0.0,OPT (prompt features only),0,0,0
+2,0.0,Greedy tree (features + embeddings),0,0,0
+2,0.0,OPT (V2 class: quartile thresholds),0,0,0
+2,0.0,Best fixed model (train),0,0,0
+2,0.0,Always Mistral-7B,0,0,0
+2,0.0,Always WizardLM-13B,0,0,0
+2,0.0,Always Mixtral-8x7B,0,0,0
+2,0.0,Always Yi-34B,0,0,0
+2,0.0,Always GPT-4,0,0,0
+2,0.0,Regress-and-compare (HAIM-style),0,0,0
+2,0.0,Label tree (CART),0,0,0
+2,0.0,RouteLLM-style classifier,0,0,0
+2,0.025,OPT (features + embeddings),0,0,0
+2,0.025,OPT (prompt features only),0,0,0
+2,0.025,Greedy tree (features + embeddings),0,0,0
+2,0.025,OPT (V2 class: quartile thresholds),0,0,0
+2,0.025,Best fixed model (train),0,0,0
+2,0.025,Always Mistral-7B,0,0,0
+2,0.025,Always WizardLM-13B,0,0,0
+2,0.025,Always Mixtral-8x7B,0,0,0
+2,0.025,Always Yi-34B,0,0,0
+2,0.025,Always GPT-4,0,0,0
+2,0.025,Regress-and-compare (HAIM-style),0,0,0
+2,0.025,Label tree (CART),0,0,0
+2,0.025,RouteLLM-style classifier,0,0,0
+2,0.05,OPT (features + embeddings),0,0,0
+2,0.05,OPT (prompt features only),0,0,0
+2,0.05,Greedy tree (features + embeddings),0,0,0
+2,0.05,OPT (V2 class: quartile thresholds),0,0,0
+2,0.05,Best fixed model (train),0,0,0
+2,0.05,Always Mistral-7B,0,0,0
+2,0.05,Always WizardLM-13B,0,0,0
+2,0.05,Always Mixtral-8x7B,0,0,0
+2,0.05,Always Yi-34B,0,0,0
+2,0.05,Always GPT-4,0,0,0
+2,0.05,Regress-and-compare (HAIM-style),0,0,0
+2,0.05,Label tree (CART),0,0,0
+2,0.05,RouteLLM-style classifier,0,0,0
+2,0.1,OPT (features + embeddings),0,0,0
+2,0.1,OPT (prompt features only),0,0,0
+2,0.1,Greedy tree (features + embeddings),0,0,0
+2,0.1,OPT (V2 class: quartile thresholds),0,0,0
+2,0.1,Best fixed model (train),0,0,0
+2,0.1,Always Mistral-7B,0,0,0
+2,0.1,Always WizardLM-13B,0,0,0
+2,0.1,Always Mixtral-8x7B,0,0,0
+2,0.1,Always Yi-34B,0,0,0
+2,0.1,Always GPT-4,0,0,0
+2,0.1,Regress-and-compare (HAIM-style),0,0,0
+2,0.1,Label tree (CART),0,0,0
+2,0.1,RouteLLM-style classifier,0,0,0
+2,0.2,OPT (features + embeddings),0,0,0
+2,0.2,OPT (prompt features only),0,0,0
+2,0.2,Greedy tree (features + embeddings),0,0,0
+2,0.2,OPT (V2 class: quartile thresholds),0,0,0
+2,0.2,Best fixed model (train),0,0,0
+2,0.2,Always Mistral-7B,0,0,0
+2,0.2,Always WizardLM-13B,0,0,0
+2,0.2,Always Mixtral-8x7B,0,0,0
+2,0.2,Always Yi-34B,0,0,0
+2,0.2,Always GPT-4,0,0,0
+2,0.2,Regress-and-compare (HAIM-style),0,0,0
+2,0.2,Label tree (CART),0,0,0
+2,0.2,RouteLLM-style classifier,0,0,0
+2,0.4,OPT (features + embeddings),0,0,0
+2,0.4,OPT (prompt features only),0,0,0
+2,0.4,Greedy tree (features + embeddings),0,0,0
+2,0.4,OPT (V2 class: quartile thresholds),0,0,0
+2,0.4,Best fixed model (train),0,0,0
+2,0.4,Always Mistral-7B,0,0,0
+2,0.4,Always WizardLM-13B,0,0,0
+2,0.4,Always Mixtral-8x7B,0,0,0
+2,0.4,Always Yi-34B,0,0,0
+2,0.4,Always GPT-4,0,0,0
+2,0.4,Regress-and-compare (HAIM-style),0,0,0
+2,0.4,Label tree (CART),0,0,0
+2,0.4,RouteLLM-style classifier,0,0,0
+2,0.8,OPT (features + embeddings),0,0,0
+2,0.8,OPT (prompt features only),0,0,0
+2,0.8,Greedy tree (features + embeddings),0,0,0
+2,0.8,OPT (V2 class: quartile thresholds),0,0,0
+2,0.8,Best fixed model (train),0,0,0
+2,0.8,Always Mistral-7B,0,0,0
+2,0.8,Always WizardLM-13B,0,0,0
+2,0.8,Always Mixtral-8x7B,0,0,0
+2,0.8,Always Yi-34B,0,0,0
+2,0.8,Always GPT-4,0,0,0
+2,0.8,Regress-and-compare (HAIM-style),0,0,0
+2,0.8,Label tree (CART),0,0,0
+2,0.8,RouteLLM-style classifier,0,0,0
+3,0.0,OPT (features + embeddings),0,0,0
+3,0.0,OPT (prompt features only),0,0,0
+3,0.0,Greedy tree (features + embeddings),0,0,0
+3,0.0,OPT (V2 class: quartile thresholds),0,0,0
+3,0.0,Best fixed model (train),0,0,0
+3,0.0,Always Mistral-7B,0,0,0
+3,0.0,Always WizardLM-13B,0,0,0
+3,0.0,Always Mixtral-8x7B,0,0,0
+3,0.0,Always Yi-34B,0,0,0
+3,0.0,Always GPT-4,0,0,0
+3,0.0,Regress-and-compare (HAIM-style),0,0,0
+3,0.0,Label tree (CART),0,0,0
+3,0.0,RouteLLM-style classifier,0,0,0
+3,0.025,OPT (features + embeddings),0,0,0
+3,0.025,OPT (prompt features only),0,0,0
+3,0.025,Greedy tree (features + embeddings),0,0,0
+3,0.025,OPT (V2 class: quartile thresholds),0,0,0
+3,0.025,Best fixed model (train),0,0,0
+3,0.025,Always Mistral-7B,0,0,0
+3,0.025,Always WizardLM-13B,0,0,0
+3,0.025,Always Mixtral-8x7B,0,0,0
+3,0.025,Always Yi-34B,0,0,0
+3,0.025,Always GPT-4,0,0,0
+3,0.025,Regress-and-compare (HAIM-style),0,0,0
+3,0.025,Label tree (CART),0,0,0
+3,0.025,RouteLLM-style classifier,0,0,0
+3,0.05,OPT (features + embeddings),0,0,0
+3,0.05,OPT (prompt features only),0,0,0
+3,0.05,Greedy tree (features + embeddings),0,0,0
+3,0.05,OPT (V2 class: quartile thresholds),0,0,0
+3,0.05,Best fixed model (train),0,0,0
+3,0.05,Always Mistral-7B,0,0,0
+3,0.05,Always WizardLM-13B,0,0,0
+3,0.05,Always Mixtral-8x7B,0,0,0
+3,0.05,Always Yi-34B,0,0,0
+3,0.05,Always GPT-4,0,0,0
+3,0.05,Regress-and-compare (HAIM-style),0,0,0
+3,0.05,Label tree (CART),0,0,0
+3,0.05,RouteLLM-style classifier,0,0,0
+3,0.1,OPT (features + embeddings),0,0,0
+3,0.1,OPT (prompt features only),0,0,0
+3,0.1,Greedy tree (features + embeddings),0,0,0
+3,0.1,OPT (V2 class: quartile thresholds),0,0,0
+3,0.1,Best fixed model (train),0,0,0
+3,0.1,Always Mistral-7B,0,0,0
+3,0.1,Always WizardLM-13B,0,0,0
+3,0.1,Always Mixtral-8x7B,0,0,0
+3,0.1,Always Yi-34B,0,0,0
+3,0.1,Always GPT-4,0,0,0
+3,0.1,Regress-and-compare (HAIM-style),0,0,0
+3,0.1,Label tree (CART),0,0,0
+3,0.1,RouteLLM-style classifier,0,0,0
+3,0.2,OPT (features + embeddings),0,0,0
+3,0.2,OPT (prompt features only),0,0,0
+3,0.2,Greedy tree (features + embeddings),0,0,0
+3,0.2,OPT (V2 class: quartile thresholds),0,0,0
+3,0.2,Best fixed model (train),0,0,0
+3,0.2,Always Mistral-7B,0,0,0
+3,0.2,Always WizardLM-13B,0,0,0
+3,0.2,Always Mixtral-8x7B,0,0,0
+3,0.2,Always Yi-34B,0,0,0
+3,0.2,Always GPT-4,0,0,0
+3,0.2,Regress-and-compare (HAIM-style),0,0,0
+3,0.2,Label tree (CART),0,0,0
+3,0.2,RouteLLM-style classifier,0,0,0
+3,0.4,OPT (features + embeddings),0,0,0
+3,0.4,OPT (prompt features only),0,0,0
+3,0.4,Greedy tree (features + embeddings),0,0,0
+3,0.4,OPT (V2 class: quartile thresholds),0,0,0
+3,0.4,Best fixed model (train),0,0,0
+3,0.4,Always Mistral-7B,0,0,0
+3,0.4,Always WizardLM-13B,0,0,0
+3,0.4,Always Mixtral-8x7B,0,0,0
+3,0.4,Always Yi-34B,0,0,0
+3,0.4,Always GPT-4,0,0,0
+3,0.4,Regress-and-compare (HAIM-style),0,0,0
+3,0.4,Label tree (CART),0,0,0
+3,0.4,RouteLLM-style classifier,0,0,0
+3,0.8,OPT (features + embeddings),0,0,0
+3,0.8,OPT (prompt features only),0,0,0
+3,0.8,Greedy tree (features + embeddings),0,0,0
+3,0.8,OPT (V2 class: quartile thresholds),0,0,0
+3,0.8,Best fixed model (train),0,0,0
+3,0.8,Always Mistral-7B,0,0,0
+3,0.8,Always WizardLM-13B,0,0,0
+3,0.8,Always Mixtral-8x7B,0,0,0
+3,0.8,Always Yi-34B,0,0,0
+3,0.8,Always GPT-4,0,0,0
+3,0.8,Regress-and-compare (HAIM-style),0,0,0
+3,0.8,Label tree (CART),0,0,0
+3,0.8,RouteLLM-style classifier,0,0,0
+4,0.0,OPT (features + embeddings),0,0,0
+4,0.0,OPT (prompt features only),0,0,0
+4,0.0,Greedy tree (features + embeddings),0,0,0
+4,0.0,OPT (V2 class: quartile thresholds),0,0,0
+4,0.0,Best fixed model (train),0,0,0
+4,0.0,Always Mistral-7B,0,0,0
+4,0.0,Always WizardLM-13B,0,0,0
+4,0.0,Always Mixtral-8x7B,0,0,0
+4,0.0,Always Yi-34B,0,0,0
+4,0.0,Always GPT-4,0,0,0
+4,0.0,Regress-and-compare (HAIM-style),0,0,0
+4,0.0,Label tree (CART),0,0,0
+4,0.0,RouteLLM-style classifier,0,0,0
+4,0.025,OPT (features + embeddings),0,0,0
+4,0.025,OPT (prompt features only),0,0,0
+4,0.025,Greedy tree (features + embeddings),0,0,0
+4,0.025,OPT (V2 class: quartile thresholds),0,0,0
+4,0.025,Best fixed model (train),0,0,0
+4,0.025,Always Mistral-7B,0,0,0
+4,0.025,Always WizardLM-13B,0,0,0
+4,0.025,Always Mixtral-8x7B,0,0,0
+4,0.025,Always Yi-34B,0,0,0
+4,0.025,Always GPT-4,0,0,0
+4,0.025,Regress-and-compare (HAIM-style),0,0,0
+4,0.025,Label tree (CART),0,0,0
+4,0.025,RouteLLM-style classifier,0,0,0
+4,0.05,OPT (features + embeddings),0,0,0
+4,0.05,OPT (prompt features only),0,0,0
+4,0.05,Greedy tree (features + embeddings),0,0,0
+4,0.05,OPT (V2 class: quartile thresholds),0,0,0
+4,0.05,Best fixed model (train),0,0,0
+4,0.05,Always Mistral-7B,0,0,0
+4,0.05,Always WizardLM-13B,0,0,0
+4,0.05,Always Mixtral-8x7B,0,0,0
+4,0.05,Always Yi-34B,0,0,0
+4,0.05,Always GPT-4,0,0,0
+4,0.05,Regress-and-compare (HAIM-style),0,0,0
+4,0.05,Label tree (CART),0,0,0
+4,0.05,RouteLLM-style classifier,0,0,0
+4,0.1,OPT (features + embeddings),0,0,0
+4,0.1,OPT (prompt features only),0,0,0
+4,0.1,Greedy tree (features + embeddings),0,0,0
+4,0.1,OPT (V2 class: quartile thresholds),0,0,0
+4,0.1,Best fixed model (train),0,0,0
+4,0.1,Always Mistral-7B,0,0,0
+4,0.1,Always WizardLM-13B,0,0,0
+4,0.1,Always Mixtral-8x7B,0,0,0
+4,0.1,Always Yi-34B,0,0,0
+4,0.1,Always GPT-4,0,0,0
+4,0.1,Regress-and-compare (HAIM-style),0,0,0
+4,0.1,Label tree (CART),0,0,0
+4,0.1,RouteLLM-style classifier,0,0,0
+4,0.2,OPT (features + embeddings),0,0,0
+4,0.2,OPT (prompt features only),0,0,0
+4,0.2,Greedy tree (features + embeddings),0,0,0
+4,0.2,OPT (V2 class: quartile thresholds),0,0,0
+4,0.2,Best fixed model (train),0,0,0
+4,0.2,Always Mistral-7B,0,0,0
+4,0.2,Always WizardLM-13B,0,0,0
+4,0.2,Always Mixtral-8x7B,0,0,0
+4,0.2,Always Yi-34B,0,0,0
+4,0.2,Always GPT-4,0,0,0
+4,0.2,Regress-and-compare (HAIM-style),0,0,0
+4,0.2,Label tree (CART),0,0,0
+4,0.2,RouteLLM-style classifier,0,0,0
+4,0.4,OPT (features + embeddings),0,0,0
+4,0.4,OPT (prompt features only),0,0,0
+4,0.4,Greedy tree (features + embeddings),0,0,0
+4,0.4,OPT (V2 class: quartile thresholds),0,0,0
+4,0.4,Best fixed model (train),0,0,0
+4,0.4,Always Mistral-7B,0,0,0
+4,0.4,Always WizardLM-13B,0,0,0
+4,0.4,Always Mixtral-8x7B,0,0,0
+4,0.4,Always Yi-34B,0,0,0
+4,0.4,Always GPT-4,0,0,0
+4,0.4,Regress-and-compare (HAIM-style),0,0,0
+4,0.4,Label tree (CART),0,0,0
+4,0.4,RouteLLM-style classifier,0,0,0
+4,0.8,OPT (features + embeddings),0,0,0
+4,0.8,OPT (prompt features only),0,0,0
+4,0.8,Greedy tree (features + embeddings),386,384,5716
+4,0.8,OPT (V2 class: quartile thresholds),0,0,0
+4,0.8,Best fixed model (train),0,0,0
+4,0.8,Always Mistral-7B,0,0,0
+4,0.8,Always WizardLM-13B,0,0,0
+4,0.8,Always Mixtral-8x7B,0,0,0
+4,0.8,Always Yi-34B,0,0,0
+4,0.8,Always GPT-4,0,0,0
+4,0.8,Regress-and-compare (HAIM-style),0,0,0
+4,0.8,Label tree (CART),0,0,0
+4,0.8,RouteLLM-style classifier,0,0,0

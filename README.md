@@ -63,3 +63,9 @@ The five report figures retain the original visual assets. Report text and saved
 Lambda changes the cost penalty. A result at one lambda is not evidence of superiority at all cost preferences. Validation selection targets an accuracy tolerance but cannot guarantee it on test. Exact tree optimization is restricted to the specified finite tree class. Transfer depends on the task family and feature representation.
 
 The supplementary run reproduced both OPT variants, best fixed and classifier at lambda 0.2. Regress-and-compare differed from its historical CSV for an unresolved reason. Its rerun values are retained for transparency, but the new sensitivity conclusion uses OPT versus best fixed only. See the [audit record](docs/sensitivity_run_record.json).
+
+## Embedding-cost selection correction
+
+Validation now charges embedding overhead only when the candidate OPT or greedy tree uses an embedding component; operating-point selection uses the same policy-specific accounting as test evaluation. The [controlled rerun](results/embedding_cost_fix/verification_summary.txt) compares the old and corrected code in the same environment. All 35 main OPT settings, all five operating points, original-split bootstrap intervals, and the checked transfer results are unchanged. One greedy result changes at the fifth split (seed 4), lambda 0.8: reward increases from 0.617891 to 0.623568. Historical V3 CSVs are preserved; corrected before/after results are stored separately in `results/embedding_cost_fix/`. Historical rerun discrepancies are documented separately and are not attributed to this fix. The suite now contains 21 tests.
+
+Legacy CSV method identifiers containing `Cascade with oracle verifier (bound)` are retained for compatibility. The report and displayed figure label identify this as an idealized perfect-verifier reference, not a cost-adjusted reward upper bound.

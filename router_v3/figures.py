@@ -39,7 +39,7 @@ def fig_frontier(m):
         s = sub[sub.method == meth].sort_values('lambda')
         ax.plot(s.cost_per_1000_usd, s.quality, color=col, marker=mk, ls=ls, lw=lw, ms=6, label=meth, zorder=5 if meth == OPT else 3)
     b = sub[sub.method == 'Cascade with oracle verifier (bound)'].sort_values('lambda')
-    ax.scatter(b.cost_per_1000_usd, b.quality, facecolor='none', edgecolor=GRAY, marker='o', s=40, label='Cascade, perfect verifier (bound)')
+    ax.scatter(b.cost_per_1000_usd, b.quality, facecolor='none', edgecolor=GRAY, marker='o', s=40, label='Cascade, perfect verifier (idealized reference)')
     ax.set_xscale('log')
     ax.set(xlabel='Historical cost incl. router (USD per 1,000 prompts, log scale)', ylabel='Mean recorded accuracy')
     ax.set_title('Quality–cost frontier: interpretable vs practical routers (test)', loc='left')
