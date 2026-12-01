@@ -1,0 +1,39 @@
+pattern,lambda,mean,std,count,share_positive,comparison
+GPT-4 sampled (20%),0.1,0.0002927345236292937,0.001007831397769976,15,0.5333333333333333,opt.knn minus Column means
+GPT-4 sampled (20%),0.2,0.016154865049248804,0.005145266011037595,15,1.0,opt.knn minus Column means
+Random 25%,0.1,-0.0013161441990151494,0.0018785625487475447,15,0.26666666666666666,opt.knn minus Column means
+Random 25%,0.2,-0.0036381302115856403,0.003807958228353075,15,0.13333333333333333,opt.knn minus Column means
+Random 50%,0.1,0.00032511893127578815,0.002306089788254272,15,0.4666666666666667,opt.knn minus Column means
+Random 50%,0.2,-0.021955598155818438,0.007652462721649662,15,0.0,opt.knn minus Column means
+Random 75%,0.1,-0.000867644950785292,0.001821512921227448,15,0.2,opt.knn minus Column means
+Random 75%,0.2,-0.011358457396227465,0.007689369285892474,15,0.0,opt.knn minus Column means
+Yi-34B added late (half of tasks),0.1,-0.003706015761441524,0.005714188994551704,15,0.2,opt.knn minus Column means
+Yi-34B added late (half of tasks),0.2,-0.00736569388630941,0.015982079855905697,15,0.06666666666666667,opt.knn minus Column means
+GPT-4 sampled (20%),0.1,0.0008539435450480563,0.002068990381811729,15,0.6666666666666666,Low-rank with side information minus Rank-four SVD (report)
+GPT-4 sampled (20%),0.2,0.0009554669450072254,0.00499148057247291,15,0.6666666666666666,Low-rank with side information minus Rank-four SVD (report)
+Random 25%,0.1,0.0006719640485359039,0.0024240426912136353,15,0.5333333333333333,Low-rank with side information minus Rank-four SVD (report)
+Random 25%,0.2,-0.0006173848264452886,0.002527415422350891,15,0.3333333333333333,Low-rank with side information minus Rank-four SVD (report)
+Random 50%,0.1,-0.00207851987846613,0.002641225654689726,15,0.2,Low-rank with side information minus Rank-four SVD (report)
+Random 50%,0.2,0.0018461438091334826,0.0045842995019510285,15,0.6666666666666666,Low-rank with side information minus Rank-four SVD (report)
+Random 75%,0.1,-0.004116380419619732,0.00404691875515723,15,0.13333333333333333,Low-rank with side information minus Rank-four SVD (report)
+Random 75%,0.2,-0.00595038521502053,0.008862123130240283,15,0.26666666666666666,Low-rank with side information minus Rank-four SVD (report)
+Yi-34B added late (half of tasks),0.1,0.0016349843605458843,0.007202644980138861,15,0.6666666666666666,Low-rank with side information minus Rank-four SVD (report)
+Yi-34B added late (half of tasks),0.2,-0.007891124645773958,0.017764592872571712,15,0.5333333333333333,Low-rank with side information minus Rank-four SVD (report)
+GPT-4 sampled (20%),0.1,-2.2300175159066053e-07,0.001535681318872667,15,0.5333333333333333,Low-rank with side information minus opt.knn
+GPT-4 sampled (20%),0.2,0.001688019838013773,0.004639423833772042,15,0.8,Low-rank with side information minus opt.knn
+Random 25%,0.1,0.0016270157965194412,0.0021186233303070808,15,0.8,Low-rank with side information minus opt.knn
+Random 25%,0.2,0.0036297530805983786,0.0031788891646801153,15,0.9333333333333333,Low-rank with side information minus opt.knn
+Random 50%,0.1,-0.0026513882697015417,0.0030685664983797025,15,0.2,Low-rank with side information minus opt.knn
+Random 50%,0.2,0.021717285626922687,0.008026563739227076,15,1.0,Low-rank with side information minus opt.knn
+Random 75%,0.1,-0.0029014825217738758,0.004471383696615362,15,0.3333333333333333,Low-rank with side information minus opt.knn
+Random 75%,0.2,-0.0006492884205340813,0.00934394314617621,15,0.4666666666666667,Low-rank with side information minus opt.knn
+Yi-34B added late (half of tasks),0.1,0.007433692884360103,0.008258574136064569,15,0.9333333333333333,Low-rank with side information minus opt.knn
+Yi-34B added late (half of tasks),0.2,-0.012271739364212471,0.02181286111294849,15,0.4,Low-rank with side information minus opt.knn
+GPT-4 sampled (20%),0.1,-0.00424534174187301,0.003117983202045986,15,0.06666666666666667,opt.knn minus Complete cases only
+GPT-4 sampled (20%),0.2,-0.020164554409082484,0.0030512511900758236,15,0.0,opt.knn minus Complete cases only
+Random 25%,0.1,-0.0006671253340941725,0.0032114656708441304,15,0.3333333333333333,opt.knn minus Complete cases only
+Random 25%,0.2,-0.002933664335725735,0.004279566046558448,15,0.26666666666666666,opt.knn minus Complete cases only
+Random 50%,0.1,0.007778317068090564,0.005878769226647861,15,1.0,opt.knn minus Complete cases only
+Random 50%,0.2,-0.014224361318746544,0.009904754457021681,15,0.06666666666666667,opt.knn minus Complete cases only
+Yi-34B added late (half of tasks),0.1,0.029961454089353867,0.04511658144942038,15,0.6666666666666666,opt.knn minus Complete cases only
+Yi-34B added late (half of tasks),0.2,0.03241000852801436,0.05277659085926281,15,0.6,opt.knn minus Complete cases only
